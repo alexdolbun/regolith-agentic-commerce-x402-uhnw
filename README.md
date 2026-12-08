@@ -2,9 +2,9 @@
 
 **Public OSS** by Aleksei Dolgikh (@alexdolbun) for Denis Karzhemankin / Regolith.com.
 
-Vision: Scale from ~20k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce with ~4-5M x402-enabled AI agents (esp. Base), 5-min KYC, multi-stablecoin rails, private always-available inference for UHNWIs, OSS public goods.
+Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce with millions of x402-enabled AI agents (esp. Base), 5-min KYC, multi-stablecoin rails, private always-available inference for UHNWIs, OSS public goods.
 
-Current public stats (Regolith.com ~Dec 2026): ~19.8k users, 99 countries, 54k purchases, $54M+ value. SpaceX Pre-IPO entry at $15.90/share.
+**Current public stats (Regolith.com, Dec 8 2026):** 19,838 users, 100 countries, 54,097 purchases, $54M+ value. SpaceX Pre-IPO entry at $15.90/share (IPO at $135 June 2026).
 
 ## Multi-Asset Agentic Commerce Activation Diagram
 
@@ -16,7 +16,7 @@ flowchart TD
     end
 
     subgraph Collection["Agent Discovery & Scoring"]
-        Agents["~4-5M x402 Agents<br/>2.5M+ on Base"]
+        Agents["x402 Agents + ERC-8004<br/>~2.4M registrations<br/>~2.8k live profiled"]
         Score[On-chain Scoring<br/>High-signal prioritization]
         Prompt[Exclusive Prompt<br/>to Human Host]
     end
@@ -27,7 +27,7 @@ flowchart TD
     end
 
     subgraph Control["Control / Retention Layer"]
-        Infer[Private Inference Gateway<br/>Uncensored/RLed/Abliterated<br/>Qwen/Gemma Heretic etc.<br/>Hot Aisle AMD MI300X ~$2.99-3.39/GPU/hr<br/>Kazakhstan DC Valley ~$0.025/kWh<br/>1000+ tps single-node / 100k tps clustered]
+        Infer[Private Inference Gateway<br/>Uncensored/RLed/Abliterated<br/>Qwen/Gemma etc.<br/>Hot Aisle AMD MI300X $2.99-3.39/GPU/hr<br/>Kazakhstan DC Valley ~$0.025/kWh<br/>High tok/s single-node / clustered]
         Access[Always-Available vs<br/>Anthropic/OpenAI Refusals<br/>for UHNWIs/HNWIs]
     end
 
@@ -38,35 +38,55 @@ flowchart TD
     Access --> Regolith
 ```
 
+## Key Verified Stats (Dec 2026)
+
+| Metric | Value | Source |
+|--------|-------|--------|
+| x402 cumulative txs | 212,442,424 | agenteconomy.to (Dec 7) |
+| x402 settled volume | $44.2M | agenteconomy.to |
+| x402 daily txs (Dec 6) | ~446k | agenteconomy.to |
+| x402 services listed | 1,629 | x402-list.com |
+| ERC-8004 registrations | ~2.38M (multi-chain) | agenteconomy.to / satohub |
+| ERC-8004 live agents | ~2.8k | onchainagentintel.io |
+| Hot Aisle MI300X | $2.99/GPU-hr on-demand | Multiple trackers (Dec 8) |
+| Kazakhstan power | $0.025/kWh | Official Data Center Valley |
+| Regolith users | 19,838 / 100 countries | regolith.com |
+
+See `sources.md` for full citations and `tables/` for detailed data.
+
 ## Prognosis Table: 20k → 1M Users
 
 | Stage | Users | Volume Processed | Est. CAC | LTV (est.) | Valuation Impact | Notes |
 |-------|-------|------------------|----------|------------|------------------|-------|
-| Current (Dec 2026) | ~20k | $54M+ | ~$255 (seed proxy) | High ticket | Seed-stage | Organic + personal managers |
+| Current (Dec 2026) | ~19.8k | $54M+ | ~$255 (seed proxy) | High ticket | Seed-stage | Organic + personal managers |
 | + Agent Funnel (6-12 mo) | 100k | $200-300M | <$50 | 5-10x | Series A | Viral x402 loops, 5-min KYC |
 | Scale (12-24 mo) | 500k | $500M-1B | <$30 | 10x+ | Growth | Multi-stable + private inference retention |
 | Target | 1M HNWI/UHNWI | $1B+ | <$20 | Lifetime | $1B+ market cap path | Always-on inference + OSS value |
 
 ## Key Protocols & Prices
 
-- **x402**: HTTP 402 revival for agent micropayments. Facilitators on Base, Solana, etc. No fees on many rails.
-- **Stablecoins**: USDC (Base preferred), USDT (TRC20/ERC20/BSC), natives.
-- **Private Inference**: Hot Aisle AMD MI300X ~$2.99–3.39/GPU/hr. Kazakhstan Ekibastuz DC ~$0.025/kWh (2027 phases). Target 1000+ tps single, 100k tps clustered.
+- **x402**: HTTP 402 for agent micropayments. Linux Foundation governance since July 2026 (40 members incl. Visa, Mastercard, Stripe, Coinbase, AWS, Circle). Facilitators primarily Coinbase CDP on Base/Solana. Cumulative ~212M txs / $44M settled. Organic volume much smaller than raw.
+- **ERC-8004**: Agent identity registry. Millions of registrations, thousands live.
+- **Stablecoins**: USDC (Base dominant), USDT (TRC20/ERC20/BSC), natives.
+- **Private Inference**: Hot Aisle AMD MI300X $2.99–3.39/GPU/hr. Kazakhstan Ekibastuz DC Valley ~$0.025/kWh (1 GW target, PUE 1.2, phases 2027). High-throughput for uncensored/abliterated models.
 - **KYC**: Veriff 5-min portable credential.
 - **OSS**: AgentTreasury library, upstream x402, public performance oracle.
 
 ## Commercial ROI References
 
-- Niche agentic successes: Sapiom, Natural, Catena Labs.
-- Comparable private markets: iCapital, CAIS, Allocate.
+- Niche agentic: Sapiom ($50M raised, 270M+ txs, Series A $35M Aug 2026, ~$300M est. val).
+- Comparable private markets: iCapital (>$7.5B val, $1.5B+ raised), CAIS (>$2B val).
 - Regolith unique: low barrier ($50-100), Pre-IPO access (SpaceX $15.90), personal managers, Paul AI, multi-product matrix.
 
 ## Links
 
-- Regolith: https://regolith.com/ (Pre-IPO: /cabinet/offers/pre-ipo/)
-- UnicornsMap company page: https://unicornsmap.com/radar/regolith
-- SpaceX example: historical $15.90 entry → IPO upside.
+- Regolith: https://regolith.com/
+- UnicornsMap: https://unicornsmap.com/radar/regolith
+- x402: https://x402.org/ | https://agenteconomy.to/x402 | https://x402-list.com/
+- Linux Foundation x402: https://www.linuxfoundation.org/press/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications
 
 This repo is for public discussion, CI/CD of materials, and market education on Regolith.com + agentic commerce. Contributions welcome (PRs for tables, diagrams, more currencies).
 
 **Not investment advice.** Public OSINT + proposal materials.
+
+Last updated: Dec 8, 2026.
