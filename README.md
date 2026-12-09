@@ -46,6 +46,7 @@ flowchart TD
 |--------|-------|--------|
 | x402 cumulative txs | ~213M | agenteconomy.to (Dec 9) |
 | x402 settled volume | ~$44.3M | agenteconomy.to |
+| x402 organic (recent 30d) | ~$1.7M | x402stats.io (filtered) |
 | Meta Muse | High MAU, shopping focus, rapid growth | Estimates / Sensor Tower |
 | Grok Bot | 800k+ paid weekly | SpaceX Q3 2026 |
 | Hermes | ~269k GitHub stars, top tokens | OpenRouter / GitHub |
@@ -53,7 +54,7 @@ flowchart TD
 | DeepSeek V4.1 Flash 1017 Abliterated | 94%→1% refusals | Benchmarks |
 | Julia-2 decision latency | 4.7 ms median (RTX PRO 6000) | Supersonic Labs |
 
-See `sources.md`, `tables/regolith-product-matrix-uhnw.md`, `notes/customer-acquisition-algorithms-edge-agents.md`, `tables/acquisition-roi-refined.md`, `tables/uncensored-cybersecurity-and-decision-models.md`, `notes/uhnw-hnwi-offerings-roi-cyber.md`, `notes/growth-hacking-plan-1m-users-1b-volume.md` and other tables/ for full data.
+See `sources.md`, `tables/regolith-product-matrix-uhnw.md`, `notes/customer-acquisition-algorithms-edge-agents.md`, `notes/engineering-sketches-acquisition-topup.md`, `tables/acquisition-roi-refined.md`, `tables/x402-organic-notes-dec2026.md`, `tables/uncensored-cybersecurity-and-decision-models.md`, `notes/uhnw-hnwi-offerings-roi-cyber.md`, `notes/growth-hacking-plan-1m-users-1b-volume.md` and other tables/ for full data.
 
 ## Prognosis Table: 20k → 1M Users
 
@@ -66,8 +67,10 @@ See `sources.md`, `tables/regolith-product-matrix-uhnw.md`, `notes/customer-acqu
 
 ## Links
 
+- **Engineering sketches (code + sequences)**: notes/engineering-sketches-acquisition-topup.md
 - **Customer acquisition algorithms + edge agents**: notes/customer-acquisition-algorithms-edge-agents.md
 - **Refined ROI table**: tables/acquisition-roi-refined.md
+- **x402 organic notes**: tables/x402-organic-notes-dec2026.md
 - **Product matrix (UHNW/HNWI)**: tables/regolith-product-matrix-uhnw.md
 - **UHNW offerings, ROI & cyber**: notes/uhnw-hnwi-offerings-roi-cyber.md
 - **Growth hacking plan**: notes/growth-hacking-plan-1m-users-1b-volume.md
