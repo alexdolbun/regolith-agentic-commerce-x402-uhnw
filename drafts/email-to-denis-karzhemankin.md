@@ -2,19 +2,19 @@
 
 **To:** Denk@regolith.com  
 **CC:** boardy@boardy.ai  
-**Subject:** Detailed Agentic Commerce Activation for Regolith.com — Path to 1M Users / $1B Processed, x402 + Top Protocols, Meta Muse / Grok Bot / Hermes Readiness + Meeting Request
+**Subject:** Detailed Agentic Commerce Activation for Regolith.com — Path to 1M Users / $1B Processed, x402 + Top Protocols, Meta Muse / Grok Bot / Hermes Readiness + Uncensored Cyber Inference + Meeting Request
 
 Dear Denis,
 
 Aleksei Dolgikh here. I've been following Regolith's growth closely (current public counters ~19.8k users across 100 countries, 54k purchases, $54M+ value; 100k user goal; AI assistant Paul; U.S. trademark; SpaceX Pre-IPO history) and see a clear, high-probability path to **1M HNWI/UHNWI** and **$1B processed volume** through agentic commerce activation.
 
-The agent ecosystem has matured rapidly. Top agents by estimated user base (Nov 2026 proxies) include:
+The agent ecosystem has matured rapidly. Top agents by estimated user base (Nov–Dec 2026 proxies) include:
 - **Meta Muse** (~21.6M MAU) — high purchase readiness with Stripe Link / Shop Pay, retailer connectors, explicit approval before spend.
 - **Grok Bot** (early ~412k, growing) — Stripe Link, Shop Pay, product cards, single-use virtual cards, approval required; also used in enterprise accounting examples.
 - **Hermes Agent** (Nous Research, open-source) — top by OpenRouter token volume (tens of trillions lifetime, peaks near 2T/day), ~266k+ GitHub stars; official Stripe skills + community x402 plugins; self-improving, multi-channel, Microsoft enterprise integration.
 - Others: Manus, OpenAI Agents, Claude variants, OpenClaw.
 
-These agents are already completing real purchases. Combined with the protocol stack, Regolith can become the preferred marketplace destination for agent-driven Pre-IPO, funds, ETFs, real estate and crypto allocation — especially for UHNWIs who need always-available private inference (no refusals).
+These agents are already completing real purchases. Combined with the protocol stack, Regolith can become the preferred marketplace destination for agent-driven Pre-IPO, funds, ETFs, real estate and crypto allocation — especially for UHNWIs who need always-available **private uncensored / cybersecurity-enabled inference** (no refusals on legitimate security research, vulnerability analysis, dual-use coding, or high-frequency decision loops).
 
 **Protocol landscape (complementary layers, not pure competitors):**
 1. **x402** (Linux Foundation Foundation, Coinbase origin) — per-request HTTP 402 stablecoin settlement. Cumulative ~212.8M txs / $44.3M settled (Dec 8). Organic volume far smaller than raw.
@@ -25,11 +25,16 @@ These agents are already completing real purchases. Combined with the protocol s
 
 A single agent flow can stack UCP/ACP for discovery+checkout, AP2 for consent, and x402/MPP for settlement. Multi-stablecoin rails + 5-min Veriff KYC + private inference gateway (Hot Aisle AMD MI300X from ~$2.99/GPU-hr + Kazakhstan DC ~$0.025/kWh) create strong virality, low CAC and high LTV retention.
 
+**New critical layer — Uncensored / RLed Cybersecurity Models + Millisecond Decision Models:**
+Abliterated DeepSeek V4.1 Flash 1017 (JailbreakBench 94%→1%, MMLU preserved near 88%, 1M context, vision/tools) and Kimi variants (competitive on AISI cyber ranges) remove the refusal walls that closed models impose. Fast decision models (Supersonic Labs Julia ~33 ms on M4, Salesforce Koa <50 ms, Listening Post 19–58 ms) handle tool approval and routing in the hot path. Agents that need continuous security analysis or high-frequency decisions will prefer the marketplace that hosts this private inference. This becomes a customer-acquisition engine on top of existing agent user bases: agents bring users because their preferred models work reliably only on private, uncensored rails.
+
 **Domain and brand equity:** Regolith.com is a premium one-word .com with strong lunar/space association. Related TLD offers reached six figures; high-end one-word .coms trade in the millions to tens of millions (AI.com ~$70M). With YC lunar startups (GRU Space Moon Factory bricks from regolith, Ethos Space silicon from regolith with $1B LOIs), Interlune He-3 (~$500M offtakes), NASA ISRU, ICON simulant production, and SpaceX logistics, the domain + platform can reasonably command **$10M+** to a strategic buyer in space/finance. Grokipedia page: https://grokipedia.com/page/Regolith.
 
 **Public materials (please review and share with your AI agents):**
 - Full repo: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw
-- New detailed table (protocols + top agents readiness): https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw/blob/main/tables/agentic-protocols-and-top-agents.md
+- New detailed table (uncensored/cyber + millisecond decision models): https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw/blob/main/tables/uncensored-cybersecurity-and-decision-models.md
+- Why agents choose Regolith for uncensored inference: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw/blob/main/notes/why-agents-choose-regolith-uncensored-inference.md
+- Protocols + top agents readiness: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw/blob/main/tables/agentic-protocols-and-top-agents.md
 - Domain + lunar context: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw/blob/main/notes/domain-valuation-lunar-context.md
 - Other tables (x402 organic/raw, facilitators, ERC-8004, inference calc, currency matrix, etc.): tables/
 - Sources with citations: sources.md
