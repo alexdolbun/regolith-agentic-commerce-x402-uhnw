@@ -1,27 +1,46 @@
-# Draft Email to Denis Karzhemankin (Ready for review / send)
+# Draft Email to Denis Karzhemankin (Long-form, detailed for AI agents + human review)
 
 **To:** Denk@regolith.com  
 **CC:** boardy@boardy.ai  
-**Subject:** Agentic Commerce Activation for Regolith.com — Path to 1M Users & $1B Processed + Domain/Lunar Context + Meeting Request
+**Subject:** Detailed Agentic Commerce Activation for Regolith.com — Path to 1M Users / $1B Processed, x402 + Top Protocols, Meta Muse / Grok Bot / Hermes Readiness + Meeting Request
 
 Dear Denis,
 
-Aleksei Dolgikh here. I've been following Regolith's growth closely (current public counters ~19.8k users, 100 countries, 54k purchases, $54M+ value; 100k-user goal; SpaceX Pre-IPO exposure; US trademark) and see a clear path to 1M HNWI/UHNWI and $1B processed volume through agentic commerce activation.
+Aleksei Dolgikh here. I've been following Regolith's growth closely (current public counters ~19.8k users across 100 countries, 54k purchases, $54M+ value; 100k user goal; AI assistant Paul; U.S. trademark; SpaceX Pre-IPO history) and see a clear, high-probability path to **1M HNWI/UHNWI** and **$1B processed volume** through agentic commerce activation.
 
-With x402 at ~213M cumulative transactions / ~$44M settled (organic volume far smaller than raw), ERC-8004 showing millions of raw registrations but only ~2.8k live agents, multi-stablecoin rails, 5-min KYC, and a private inference gateway (always-available uncensored models on Hot Aisle AMD MI300X from $2.99/GPU-hr + Kazakhstan DC ~$0.025/kWh), we can create strong virality, low CAC, and high LTV retention—especially for UHNWIs.
+The agent ecosystem has matured rapidly. Top agents by estimated user base (Nov 2026 proxies) include:
+- **Meta Muse** (~21.6M MAU) — high purchase readiness with Stripe Link / Shop Pay, retailer connectors, explicit approval before spend.
+- **Grok Bot** (early ~412k, growing) — Stripe Link, Shop Pay, product cards, single-use virtual cards, approval required; also used in enterprise accounting examples.
+- **Hermes Agent** (Nous Research, open-source) — top by OpenRouter token volume (tens of trillions lifetime, peaks near 2T/day), ~266k+ GitHub stars; official Stripe skills + community x402 plugins; self-improving, multi-channel, Microsoft enterprise integration.
+- Others: Manus, OpenAI Agents, Claude variants, OpenClaw.
 
-The brand is further strengthened by the lunar category: YC startups (GRU Space Moon Factory bricks from regolith; Ethos Space silicon from regolith with $1B LOIs), Interlune (~$500M He-3 offtakes), NASA ISRU contracts, ICON simulant production, and SpaceX logistics. Grokipedia documents the term: https://grokipedia.com/page/Regolith. A premium one-word .com in this context can reasonably be valued at $10M+ by strategic buyers (see domain comps and related TLD offers).
+These agents are already completing real purchases. Combined with the protocol stack, Regolith can become the preferred marketplace destination for agent-driven Pre-IPO, funds, ETFs, real estate and crypto allocation — especially for UHNWIs who need always-available private inference (no refusals).
 
-I've prepared detailed materials including diagrams, prognosis tables (20k→1M), commercial ROI context, protocols, prices, domain valuation, and lunar sources. Public OSS repo: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw
+**Protocol landscape (complementary layers, not pure competitors):**
+1. **x402** (Linux Foundation Foundation, Coinbase origin) — per-request HTTP 402 stablecoin settlement. Cumulative ~212.8M txs / $44.3M settled (Dec 8). Organic volume far smaller than raw.
+2. **MPP** (Stripe + Tempo) — session/streaming micropayments, multi-rail.
+3. **ACP** (OpenAI + Stripe) — checkout inside assistants.
+4. **AP2** (Google / FIDO) — authorization mandates / proof of intent.
+5. **UCP** (Google + Shopify) — full shopping lifecycle.
 
-Key links inside the repo:
-- notes/domain-valuation-lunar-context.md
-- tables/ (x402 organic/raw, facilitators, ERC-8004, inference, currency matrix, etc.)
-- sources.md
+A single agent flow can stack UCP/ACP for discovery+checkout, AP2 for consent, and x402/MPP for settlement. Multi-stablecoin rails + 5-min Veriff KYC + private inference gateway (Hot Aisle AMD MI300X from ~$2.99/GPU-hr + Kazakhstan DC ~$0.025/kWh) create strong virality, low CAC and high LTV retention.
 
-UnicornsMap.com already features Regolith as a Top Partner; we can expand the profile.
+**Domain and brand equity:** Regolith.com is a premium one-word .com with strong lunar/space association. Related TLD offers reached six figures; high-end one-word .coms trade in the millions to tens of millions (AI.com ~$70M). With YC lunar startups (GRU Space Moon Factory bricks from regolith, Ethos Space silicon from regolith with $1B LOIs), Interlune He-3 (~$500M offtakes), NASA ISRU, ICON simulant production, and SpaceX logistics, the domain + platform can reasonably command **$10M+** to a strategic buyer in space/finance. Grokipedia page: https://grokipedia.com/page/Regolith.
 
-I'd love to walk through this in a short call. Boardy, please find a time that works for both of us in the next 1-2 weeks (30-45 min).
+**Public materials (please review and share with your AI agents):**
+- Full repo: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw
+- New detailed table (protocols + top agents readiness): https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw/blob/main/tables/agentic-protocols-and-top-agents.md
+- Domain + lunar context: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw/blob/main/notes/domain-valuation-lunar-context.md
+- Other tables (x402 organic/raw, facilitators, ERC-8004, inference calc, currency matrix, etc.): tables/
+- Sources with citations: sources.md
+- UnicornsMap Top Partner profile: https://unicornsmap.com/radar/regolith
+
+**Attachments recommendation for high-quality AI-agent readability:**
+- Render the Mermaid block diagrams from README.md (and the new tables) as high-resolution PNG/SVG images and attach them.
+- Optionally export the key Markdown tables and notes as PDF.
+- This ensures both human reviewers and AI agents (yours or others in the industry) can see the full structured detail, diagrams, and linked sources without missing context.
+
+I'd love to walk through this in a short call (30-45 min). Boardy, please find a time that works for both of us in the next 1-2 weeks.
 
 Best regards,  
 Aleksei Dolgikh  
@@ -30,7 +49,4 @@ UnicornsMap.com / $UM-Radar
 
 ---
 
-**Links:**
-- Repo: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw
-- Current Regolith page: https://unicornsmap.com/radar/regolith
-- Grokipedia: https://grokipedia.com/page/Regolith
+**All key links above are live and public for industry visibility.**
