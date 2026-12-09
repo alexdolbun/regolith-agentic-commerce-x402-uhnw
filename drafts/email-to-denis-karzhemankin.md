@@ -2,15 +2,22 @@
 
 **To:** Denk@regolith.com  
 **CC:** boardy@boardy.ai  
-**Subject:** Agentic Commerce Activation for Regolith.com — Path to 1M HNWI/UHNWI & $1B Processed + Meeting Request
+**Subject:** Agentic Commerce Activation for Regolith.com — Path to 1M Users & $1B Processed + Domain/Lunar Context + Meeting Request
 
 Dear Denis,
 
-Aleksei Dolgikh here. I've been following Regolith's growth closely (current public counters ~19.8k users, 100 countries, 54k purchases, $54M+ value; SpaceX Pre-IPO entry at $15.90/share) and see a clear path to 1M HNWI/UHNWI and $1B processed volume through agentic commerce activation.
+Aleksei Dolgikh here. I've been following Regolith's growth closely (current public counters ~19.8k users, 100 countries, 54k purchases, $54M+ value; 100k-user goal; SpaceX Pre-IPO exposure; US trademark) and see a clear path to 1M HNWI/UHNWI and $1B processed volume through agentic commerce activation.
 
-With x402 at ~213M cumulative transactions / ~$44M settled (organic 30d volume ~$1.7M of ~$2.1M raw; only ~88 real businesses), ERC-8004 showing millions of raw registrations but only ~2.8k live agents on Base+Ethereum, multi-stablecoin rails, 5-min KYC, and a private inference gateway (always-available uncensored models on Hot Aisle AMD MI300X from $2.99/GPU-hr + Kazakhstan DC ~$0.025/kWh), we can create strong virality, low CAC, and high LTV retention—especially for UHNWIs who hit refusals on closed models.
+With x402 at ~213M cumulative transactions / ~$44M settled (organic volume far smaller than raw), ERC-8004 showing millions of raw registrations but only ~2.8k live agents, multi-stablecoin rails, 5-min KYC, and a private inference gateway (always-available uncensored models on Hot Aisle AMD MI300X from $2.99/GPU-hr + Kazakhstan DC ~$0.025/kWh), we can create strong virality, low CAC, and high LTV retention—especially for UHNWIs.
 
-I've prepared detailed materials including diagrams, prognosis tables (20k→1M), commercial ROI context, protocols, and prices. Public OSS repo: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw
+The brand is further strengthened by the lunar category: YC startups (GRU Space Moon Factory bricks from regolith; Ethos Space silicon from regolith with $1B LOIs), Interlune (~$500M He-3 offtakes), NASA ISRU contracts, ICON simulant production, and SpaceX logistics. Grokipedia documents the term: https://grokipedia.com/page/Regolith. A premium one-word .com in this context can reasonably be valued at $10M+ by strategic buyers (see domain comps and related TLD offers).
+
+I've prepared detailed materials including diagrams, prognosis tables (20k→1M), commercial ROI context, protocols, prices, domain valuation, and lunar sources. Public OSS repo: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw
+
+Key links inside the repo:
+- notes/domain-valuation-lunar-context.md
+- tables/ (x402 organic/raw, facilitators, ERC-8004, inference, currency matrix, etc.)
+- sources.md
 
 UnicornsMap.com already features Regolith as a Top Partner; we can expand the profile.
 
@@ -24,5 +31,6 @@ UnicornsMap.com / $UM-Radar
 ---
 
 **Links:**
-- Repo (sources, tables, organic/raw, facilitators, ERC-8004, inference): above
+- Repo: https://github.com/alexdolbun/regolith-agentic-commerce-x402-uhnw
 - Current Regolith page: https://unicornsmap.com/radar/regolith
+- Grokipedia: https://grokipedia.com/page/Regolith

@@ -1,6 +1,6 @@
 # Sources and Resource Links
 
-Verified data as of December 8, 2026. All figures drawn from public primary sources.
+Verified data as of December 9, 2026. All figures drawn from public primary sources.
 
 ## x402 Protocol & Ecosystem
 
@@ -24,9 +24,21 @@ Verified data as of December 8, 2026. All figures drawn from public primary sour
 
 ## Regolith Platform
 
-- Homepage counters (Dec 8, 2026): 19,838 users, 100 countries, 54,097 purchases, $54M+ value. Source: [regolith.com](https://regolith.com/).
-- 5-year anniversary (Sep 2026): 19,593 users / 97 countries / $54M+. SpaceX Pre-IPO at $15.90, IPO participation. Source: [regolith.com/news/regolith-5-years-156](https://regolith.com/news/regolith-5-years-156).
-- Products: Pre-IPO, ETFs, SLAT Fund, Paul AI, cards, etc.
+- Homepage counters (Dec 2026): ~19,838 users, 100 countries, 54,097 purchases, $54M+ value. Source: [regolith.com](https://regolith.com/).
+- 5-year anniversary (Sep 2026): 19,593 users / 97 countries / $54M+. SpaceX Pre-IPO. Source: [regolith.com/news/regolith-5-years-156](https://regolith.com/news/regolith-5-years-156).
+- 100k users goal (H2 2026). Source: [regolith.com/news/regolith-community-feedback-2026-132](https://regolith.com/news/regolith-community-feedback-2026-132).
+- Products: Pre-IPO, ETFs, SLAT Fund, Paul AI, cards, etc. US trademark registered April 2026.
+
+## Lunar / Domain Context
+
+- Grokipedia Regolith: https://grokipedia.com/page/Regolith
+- NASA lunar regolith / ISRU: https://science.nasa.gov/biological-physical/leveraging-lunar-regolith-to-further-space-exploration/
+- GRU Space (YC): https://www.ycombinator.com/companies/gru-space | https://gru.space
+- Ethos Space Resources (YC): https://www.ycombinator.com/companies/ethos-space-resources | https://ethos-space.com
+- Interlune: company site / SpaceNews coverage of He-3 and NASA contracts.
+- ICON simulant facility: Payload Space / Space Economy Institute reports (Dec 2026).
+- Domain sales comps: DNJournal year-end and 2026 charts (AI.com, Voice.com, etc.). Regolith.xyz offers reported publicly.
+- Active domainers on X: @domainnamewire and community lists.
 
 ## Comparables
 
