@@ -4,23 +4,23 @@
 
 Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce with millions of AI agents (Meta Muse, Grok Bot, Hermes, etc.), x402 multi-stablecoin rails + complementary protocols, 5-min KYC, private always-available uncensored / cybersecurity-enabled inference for UHNWIs, OSS public goods.
 
-**Current public stats (Regolith.com, Dec 2026):** ~19,838 users, 100 countries, 54,097 purchases, $54M+ value. Goal of 100k users. AI assistant Paul. U.S. trademark. SpaceX Pre-IPO history.
+**Current public stats (Regolith.com, Dec 2026):** ~19,839 users, 100 countries, 54,097 purchases, $54M+ value. Goal of 100k users. AI assistant Paul. U.S. trademark. SpaceX Pre-IPO history. Recent: 100% cashback card promo (Dec 2-20).
 
 ## Multi-Layer Agentic Commerce Activation Diagram
 
 ```mermaid
 flowchart TD
     subgraph Agents["Top AI Agents by User Base"]
-        Muse[Meta Muse ~21.6M MAU<br/>High purchase readiness<br/>Stripe Link / Shop Pay]
-        Grok[Grok Bot ~412k early<br/>Stripe Link / Shop Pay<br/>Approval required]
-        Hermes[Hermes Agent<br/>Top open by tokens<br/>Stripe skills + x402 plugins]
+        Muse[Meta Muse high MAU<br/>Shopping top use<br/>Stripe Link / Shop Pay]
+        Grok[Grok Bot 800k+ paid weekly<br/>Stripe Link / Shop Pay<br/>Approval gates]
+        Hermes[Hermes Agent ~269k stars<br/>Top OpenRouter tokens ~56T+<br/>Stripe skills + x402 plugins]
         Others[Manus / OpenAI / Claude / OpenClaw]
     end
 
     subgraph Protocols["Protocol Stack (complementary)"]
         UCP_ACP[UCP / ACP<br/>Discovery + Checkout]
         AP2[AP2 Mandates<br/>Authorization]
-        x402_MPP[x402 / MPP<br/>Settlement<br/>~213M txs / $44M]
+        x402_MPP[x402 / MPP<br/>Settlement<br/>~213M txs / $44.3M]
     end
 
     subgraph Inference["Private Uncensored Inference"]
@@ -43,26 +43,28 @@ flowchart TD
 
 | Metric | Value | Source |
 |--------|-------|--------|
-| x402 cumulative txs | ~212.8M | agenteconomy.to (Dec 8) |
+| x402 cumulative txs | ~213M | agenteconomy.to (Dec 9) |
 | x402 settled volume | ~$44.3M | agenteconomy.to |
-| Meta Muse MAU | ~21.6M | Estimates Nov 2026 |
-| Hermes tokens | Top OpenRouter (tens of T) | OpenRouter |
+| Meta Muse | High MAU, shopping focus, rapid growth | Estimates / Sensor Tower |
+| Grok Bot | 800k+ paid weekly | SpaceX Q3 2026 |
+| Hermes | ~269k GitHub stars, top tokens | OpenRouter / GitHub |
 | Regolith users | ~19.8k / 100 countries | regolith.com |
-| DeepSeek V4.1 Flash 1017 Abliterated | 94%→1% refusals | Hugging Face / benchmarks |
+| DeepSeek V4.1 Flash 1017 Abliterated | 94%→1% refusals | Benchmarks |
 
-See `sources.md`, `tables/uncensored-cybersecurity-and-decision-models.md`, `tables/agentic-protocols-and-top-agents.md`, and other tables/ for full data.
+See `sources.md`, `tables/uncensored-cybersecurity-and-decision-models.md`, `tables/agentic-protocols-and-top-agents.md`, `notes/growth-hacking-plan-1m-users-1b-volume.md` and other tables/ for full data.
 
 ## Prognosis Table: 20k → 1M Users
 
 | Stage | Users | Volume Processed | Est. CAC | Notes |
 |-------|-------|------------------|----------|-------|
 | Current (Dec 2026) | ~19.8k | $54M+ | ~$255 | Organic + managers |
-| + Agent Funnel (6-12 mo) | 100k | $200-300M | <$50 | Muse/Grok/Hermes loops + 5-min KYC + uncensored inference retention |
-| Scale (12-24 mo) | 500k | $500M-1B | <$30 | Multi-protocol + private inference |
-| Target | 1M HNWI/UHNWI | $1B+ | <$20 | Always-on + OSS |
+| Phase 1 (0-3 mo) | 50-100k | $80-150M | <$80 | Agent plugins + referrals + uncensored beta |
+| Phase 2 (3-12 mo) | 100-500k | $200-500M | <$40 | Full protocol stack + inference moat |
+| Phase 3 / Target | 1M HNWI/UHNWI | $1B+ | <$20 | Always-on + OSS + global agents |
 
 ## Links
 
+- **Growth hacking plan**: notes/growth-hacking-plan-1m-users-1b-volume.md
 - Uncensored / cyber + decision models table: tables/uncensored-cybersecurity-and-decision-models.md
 - Why agents choose Regolith inference: notes/why-agents-choose-regolith-uncensored-inference.md
 - Full protocols + agents table: tables/agentic-protocols-and-top-agents.md
