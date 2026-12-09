@@ -2,7 +2,7 @@
 
 **Public OSS** by Aleksei Dolgikh (@alexdolbun) for Denis Karzhemankin / Regolith.com.
 
-Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce with millions of AI agents (Meta Muse, Grok Bot, Hermes, etc.), x402 multi-stablecoin rails + complementary protocols, 5-min KYC, private always-available inference for UHNWIs, OSS public goods.
+Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce with millions of AI agents (Meta Muse, Grok Bot, Hermes, etc.), x402 multi-stablecoin rails + complementary protocols, 5-min KYC, private always-available uncensored / cybersecurity-enabled inference for UHNWIs, OSS public goods.
 
 **Current public stats (Regolith.com, Dec 2026):** ~19,838 users, 100 countries, 54,097 purchases, $54M+ value. Goal of 100k users. AI assistant Paul. U.S. trademark. SpaceX Pre-IPO history.
 
@@ -23,14 +23,19 @@ flowchart TD
         x402_MPP[x402 / MPP<br/>Settlement<br/>~213M txs / $44M]
     end
 
+    subgraph Inference["Private Uncensored Inference"]
+        Decision[Fast Decision Models<br/>Julia / Koa ~3-50 ms<br/>Tool approval / routing]
+        Uncensored[Abliterated DeepSeek V4.1 Flash 1017<br/>Kimi variants<br/>Cybersecurity analysis]
+        Private[Private Gateway<br/>MI300X + Kazakhstan DC]
+    end
+
     subgraph Regolith["Regolith.com Marketplace"]
         KYC[5-min Veriff KYC]
         Settle[Multi-stablecoin rails]
-        Infer[Private Inference Gateway<br/>MI300X + Kazakhstan DC]
         Products[Pre-IPO / Funds / ETFs / Real Estate / Crypto / Paul AI]
     end
 
-    Agents --> Protocols --> KYC --> Settle --> Infer --> Products
+    Agents --> Protocols --> Decision --> Uncensored --> Private --> KYC --> Settle --> Products
     Protocols --> Agents
 ```
 
@@ -43,20 +48,23 @@ flowchart TD
 | Meta Muse MAU | ~21.6M | Estimates Nov 2026 |
 | Hermes tokens | Top OpenRouter (tens of T) | OpenRouter |
 | Regolith users | ~19.8k / 100 countries | regolith.com |
+| DeepSeek V4.1 Flash 1017 Abliterated | 94%→1% refusals | Hugging Face / benchmarks |
 
-See `sources.md`, `tables/agentic-protocols-and-top-agents.md`, and other tables/ for full data.
+See `sources.md`, `tables/uncensored-cybersecurity-and-decision-models.md`, `tables/agentic-protocols-and-top-agents.md`, and other tables/ for full data.
 
 ## Prognosis Table: 20k → 1M Users
 
 | Stage | Users | Volume Processed | Est. CAC | Notes |
 |-------|-------|------------------|----------|-------|
 | Current (Dec 2026) | ~19.8k | $54M+ | ~$255 | Organic + managers |
-| + Agent Funnel (6-12 mo) | 100k | $200-300M | <$50 | Muse/Grok/Hermes loops + 5-min KYC |
+| + Agent Funnel (6-12 mo) | 100k | $200-300M | <$50 | Muse/Grok/Hermes loops + 5-min KYC + uncensored inference retention |
 | Scale (12-24 mo) | 500k | $500M-1B | <$30 | Multi-protocol + private inference |
 | Target | 1M HNWI/UHNWI | $1B+ | <$20 | Always-on + OSS |
 
 ## Links
 
+- Uncensored / cyber + decision models table: tables/uncensored-cybersecurity-and-decision-models.md
+- Why agents choose Regolith inference: notes/why-agents-choose-regolith-uncensored-inference.md
 - Full protocols + agents table: tables/agentic-protocols-and-top-agents.md
 - Domain + lunar context: notes/domain-valuation-lunar-context.md
 - Other tables: tables/

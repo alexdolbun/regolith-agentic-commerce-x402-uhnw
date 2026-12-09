@@ -20,6 +20,14 @@ Verified data as of December 8-9, 2026. All figures drawn from public primary so
 - Grok Bot: Stripe Link / Shop Pay integrations, product cards, approval, X Money. Sources: FourWeekMBA, CryptoBriefing, xAI changelogs, shopping tests (a16z/Prompting Company).
 - Hermes Agent (Nous Research): Top OpenRouter tokens (~56T lifetime), high GitHub stars (~266k+), official Stripe skills, community x402 skills/plugins. Sources: risingtrends.co, FourWeekMBA, GitHub PRs, OpenRouter rankings, Signets/AlphaSignal.
 
+## Uncensored / RLed Cybersecurity Models + Decision Models
+
+- DeepSeek V4.1 Flash 1017 Abliterated/Uncensored: Hugging Face OpenUncensored, UnleashedAPI, Abliterator.ai, modelgrep.com, Obscurify.ai refusal benchmark (Dec 2026). JailbreakBench 94%→1%, MMLU preserved.
+- Kimi K3.1 Pro cyber capabilities: Reuters (Moonshot filtering), AISI/Dealroom (open-weight matches June frontier at ~$42/run), independent evaluations.
+- Cyber-tuned variants: Inference.net guides.
+- Millisecond decision models: Supersonic Labs (Julia 1 ~33 ms on M4, SLCMB), Salesforce Engineering (Koa Decisions <50 ms, 30x speedup), Listening Post LP-Decision series (19–58 ms), milliseconds.ai, AWS Strands Decider.
+- Private inference economics: Hot Aisle MI300X pricing, Kazakhstan Data Center Valley / Ekibastuz power costs (~$0.025/kWh class), AMD MI355X analyses.
+
 ## Regolith Platform
 
 - Homepage counters: ~19,838 users, 100 countries, 54,097 purchases, $54M+. Source: regolith.com.
