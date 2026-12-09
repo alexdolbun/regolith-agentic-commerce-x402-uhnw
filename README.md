@@ -2,7 +2,7 @@
 
 **Public OSS** by Aleksei Dolgikh (@alexdolbun) for Denis Karzhemankin / Regolith.com.
 
-Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce with millions of AI agents (Meta Muse, Grok Bot, Hermes, etc.), x402 multi-stablecoin rails + complementary protocols, 5-min KYC, private always-available uncensored / cybersecurity-enabled inference for UHNWIs, OSS public goods.
+Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce with millions of AI agents (Meta Muse, Grok Bot, Hermes, etc.), x402 multi-stablecoin rails + complementary protocols, 5-min KYC, private always-available uncensored / cybersecurity / cyber-defense-enabled inference + sub-millisecond decision models for UHNWIs, OSS public goods.
 
 **Current public stats (Regolith.com, Dec 2026):** ~19,839 users, 100 countries, 54,097 purchases, $54M+ value. Goal of 100k users. AI assistant Paul. U.S. trademark. SpaceX Pre-IPO history. Recent: 100% cashback card promo (Dec 2-20).
 
@@ -23,16 +23,16 @@ flowchart TD
         x402_MPP[x402 / MPP<br/>Settlement<br/>~213M txs / $44.3M]
     end
 
-    subgraph Inference["Private Uncensored Inference"]
-        Decision[Fast Decision Models<br/>Julia / Koa ~3-50 ms<br/>Tool approval / routing]
-        Uncensored[Abliterated DeepSeek V4.1 Flash 1017<br/>Kimi variants<br/>Cybersecurity analysis]
+    subgraph Inference["Private Uncensored + Cyber Defense Inference"]
+        Decision[Sub-ms / Millisecond Decision Models<br/>Julia-2 4.7 ms / Julia-1 ~3 ms class<br/>Tool approval / risk gates]
+        Uncensored[Abliterated DeepSeek V4.1 Flash 1017<br/>Kimi variants<br/>Cybersecurity / defense analysis]
         Private[Private Gateway<br/>MI300X + Kazakhstan DC]
     end
 
-    subgraph Regolith["Regolith.com Marketplace"]
+    subgraph Regolith["Regolith.com Marketplace Product Matrix"]
         KYC[5-min Veriff KYC]
         Settle[Multi-stablecoin rails]
-        Products[Pre-IPO / Funds / ETFs / Real Estate / Crypto / Paul AI]
+        Products[Pre-IPO / ETFs / Income Funds / Real Estate / Crypto / Cards / Paul AI]
     end
 
     Agents --> Protocols --> Decision --> Uncensored --> Private --> KYC --> Settle --> Products
@@ -50,8 +50,9 @@ flowchart TD
 | Hermes | ~269k GitHub stars, top tokens | OpenRouter / GitHub |
 | Regolith users | ~19.8k / 100 countries | regolith.com |
 | DeepSeek V4.1 Flash 1017 Abliterated | 94%→1% refusals | Benchmarks |
+| Julia-2 decision latency | 4.7 ms median (RTX PRO 6000) | Supersonic Labs |
 
-See `sources.md`, `tables/uncensored-cybersecurity-and-decision-models.md`, `tables/agentic-protocols-and-top-agents.md`, `notes/growth-hacking-plan-1m-users-1b-volume.md` and other tables/ for full data.
+See `sources.md`, `tables/regolith-product-matrix-uhnw.md`, `tables/uncensored-cybersecurity-and-decision-models.md`, `notes/uhnw-hnwi-offerings-roi-cyber.md`, `notes/growth-hacking-plan-1m-users-1b-volume.md` and other tables/ for full data.
 
 ## Prognosis Table: 20k → 1M Users
 
@@ -59,11 +60,13 @@ See `sources.md`, `tables/uncensored-cybersecurity-and-decision-models.md`, `tab
 |-------|-------|------------------|----------|-------|
 | Current (Dec 2026) | ~19.8k | $54M+ | ~$255 | Organic + managers |
 | Phase 1 (0-3 mo) | 50-100k | $80-150M | <$80 | Agent plugins + referrals + uncensored beta |
-| Phase 2 (3-12 mo) | 100-500k | $200-500M | <$40 | Full protocol stack + inference moat |
-| Phase 3 / Target | 1M HNWI/UHNWI | $1B+ | <$20 | Always-on + OSS + global agents |
+| Phase 2 (3-12 mo) | 100-500k | $200-500M | <$40 | Full protocol stack + inference + product matrix moat |
+| Phase 3 / Target | 1M HNWI/UHNWI | $1B+ | <$20 | Always-on cyber defense inference + OSS + global agents |
 
 ## Links
 
+- **Product matrix (UHNW/HNWI)**: tables/regolith-product-matrix-uhnw.md
+- **UHNW offerings, ROI & cyber**: notes/uhnw-hnwi-offerings-roi-cyber.md
 - **Growth hacking plan**: notes/growth-hacking-plan-1m-users-1b-volume.md
 - Uncensored / cyber + decision models table: tables/uncensored-cybersecurity-and-decision-models.md
 - Why agents choose Regolith inference: notes/why-agents-choose-regolith-uncensored-inference.md
