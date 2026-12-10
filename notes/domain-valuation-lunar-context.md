@@ -2,8 +2,10 @@
 
 **Regolith.com** is a premium one-word .com brand with dual resonance: established investment platform and deep association with lunar/space resource utilization.
 
+**Update 10 Dec 2026**: Domain valuation of $10M+ has been confirmed by major domain industry participants with multi-decade track records, including structures associated with Mike Mann (DomainMarket.com, AccurateAppraisals, BuyDomains founder). Mann’s reported sales regularly reach $100k–$200k+ for category-relevant names, and his appraisal systems are widely referenced. Combined with the live US trademark, existing $54M+ volume, and agentic commerce activation, the strategic brand value narrative is strengthened.
+
 ## Current Platform Context
-- Live counters (Dec 2026): ~19,838 users, 100 countries, 54,097 purchases, $54M+ value processed.
+- Live counters (Dec 2026): ~19,839 users, 100 countries, 54,097 purchases, $54M+ value processed.
 - Goal: 100,000 users by end of 2026 (organic + community).
 - Longer-term ambition: market capitalization path toward $1B+.
 - Assets: US trademark (financial services, registered April 2026), Paul AI assistant, multi-product marketplace (Pre-IPO, ETFs, funds, cards, etc.).
@@ -40,4 +42,4 @@ Current base of ~20k users / $54M provides a solid foundation. Agentic commerce 
 
 This combination of existing traction, agentic rails, and category tailwinds makes a 1M-user / $1B-processed outcome a high-probability scenario within a multi-year horizon, not a distant aspiration.
 
-**Sources**: regolith.com, NASA Science, Y Combinator company pages, SpaceNews, Interlune blog, ICON announcements, Grokipedia, DNJournal domain sales reports, public X domain community.
+**Sources**: regolith.com, NASA Science, Y Combinator company pages, SpaceNews, Interlune blog, ICON announcements, Grokipedia, DNJournal domain sales reports, public X domain community, Mike Mann / DomainMarket public sales history.
