@@ -1,10 +1,10 @@
-# Regolith.com Agentic Commerce Activation (x402 + Private Inference + MCP)
+# Regolith.com Agentic Commerce Activation (x402 + Private Inference + MCP + Travel)
 
 **Public OSS** by Aleksei Dolgikh (@alexdolbun) for Denis Karzhemankin / Regolith.com.
 
-Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce with millions of AI agents (Meta Muse, Grok Bot, Hermes, plus local edge agents on 2026 consumer hardware), x402 multi-stablecoin rails + complementary protocols, 5-min KYC, private always-available uncensored / cybersecurity / cyber-defense-enabled inference + sub-millisecond decision models, edge-first privacy, frictionless top-ups, and **MCP layer on the product matrix** that gives KYC’d partners and affiliates a huge distribution advantage under the Regolith.com brand.
+Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce with millions of AI agents (Meta Muse, Grok Bot, Hermes, plus local edge agents on 2026 consumer hardware), x402 multi-stablecoin rails + complementary protocols, 5-min KYC, private always-available uncensored / cybersecurity / cyber-defense-enabled inference + sub-millisecond decision models, edge-first privacy, frictionless top-ups, **MCP layer on the product matrix** that gives KYC’d partners and affiliates a huge distribution advantage under the Regolith.com brand, and **Regolith Travel agentic incentives** (high-end expeditions and luxury tickets with crypto discounts) that drive viral WOM and traffic.
 
-**Current public stats (Regolith.com, Dec 2026):** ~19,839 users, 100 countries, 54,097 purchases, $54M+ value. Goal of 100k users. AI assistant Paul. U.S. trademark. SpaceX Pre-IPO history. Recent: 100% cashback card promo (Dec 2-20). Deposit screen supports Apple Pay / Google Pay + USDT (TRC20/ERC20/BEP20). Domain valuation $10M+ confirmed by major domain experts (incl. Mike Mann structures).
+**Current public stats (Regolith.com, Dec 2026):** ~19,839 users, 100 countries, 54,097 purchases, $54M+ value. Goal of 100k users. AI assistant Paul. U.S. trademark. SpaceX Pre-IPO history. Recent: 100% cashback card promo (Dec 2-20). Deposit screen supports Apple Pay / Google Pay + USDT (TRC20/ERC20/BEP20). Domain valuation $10M+ confirmed by major domain experts (incl. Mike Mann structures). Regolith Travel: successful premium expeditions (Fuji, Kailash, Everest, etc.).
 
 ## Multi-Layer Agentic Commerce Activation Diagram
 
@@ -34,10 +34,12 @@ flowchart TD
         KYC[5-min Veriff KYC]
         TopUp[Frictionless Top-Up<br/>Apple/Google Pay + USDT smart rails]
         Products[Pre-IPO / ETFs / Income Funds / Real Estate / Crypto / Cards / Paul AI]
+        Travel[Regolith Travel<br/>High-end Expeditions<br/>Crypto Discounts + MCP/x402]
         Affiliates[KYC'd Partners & Affiliates<br/>Revenue share + distribution]
     end
 
     Agents --> MCP --> Protocols --> Decision --> Uncensored --> Private --> KYC --> TopUp --> Products
+    Travel --> MCP
     Affiliates --> MCP
     Protocols --> Agents
     Edge --> Decision
@@ -57,20 +59,22 @@ flowchart TD
 | DeepSeek V4.1 Flash 1017 Abliterated | 94%→1% refusals | Benchmarks |
 | Julia-2 decision latency | 4.7 ms median (RTX PRO 6000) | Supersonic Labs |
 | MCP current spec | ~2026-07-28 | modelcontextprotocol.io |
+| Travala Travel MCP | Live (hotels, x402, 10% rebate) | travala.com |
 
-See `sources.md`, `tables/regolith-product-matrix-uhnw.md`, `notes/regolith-mcp-on-product-matrix-developer-affiliate.md`, `tables/advanced-growth-hacks-agentic-commerce-dec2026.md`, `notes/customer-acquisition-algorithms-edge-agents.md`, `notes/engineering-sketches-acquisition-topup.md`, `tables/acquisition-roi-refined.md`, `tables/x402-organic-notes-dec2026.md`, `tables/uncensored-cybersecurity-and-decision-models.md`, `notes/uhnw-hnwi-offerings-roi-cyber.md`, `notes/growth-hacking-plan-1m-users-1b-volume.md` and other tables/ for full data.
+See `sources.md`, `tables/regolith-product-matrix-uhnw.md`, `notes/regolith-travel-agentic-incentives-uhnw.md`, `notes/regolith-mcp-on-product-matrix-developer-affiliate.md`, `tables/advanced-growth-hacks-agentic-commerce-dec2026.md`, `notes/customer-acquisition-algorithms-edge-agents.md`, `notes/engineering-sketches-acquisition-topup.md`, `tables/acquisition-roi-refined.md`, `tables/x402-organic-notes-dec2026.md`, `tables/uncensored-cybersecurity-and-decision-models.md`, `notes/uhnw-hnwi-offerings-roi-cyber.md`, `notes/growth-hacking-plan-1m-users-1b-volume.md` and other tables/ for full data.
 
 ## Prognosis Table: 20k → 1M Users
 
 | Stage | Users | Volume Processed | Est. CAC | Notes |
 |-------|-------|------------------|----------|-------|
 | Current (Dec 2026) | ~19.8k | $54M+ | ~$255 | Organic + managers |
-| Phase 1 (0-3 mo) | 50-100k | $80-150M | <$80 | Agent plugins + MCP + KYC affiliates + edge beta + top-up UX + uncensored |
-| Phase 2 (3-12 mo) | 100-500k | $200-500M | <$40 | Full protocol stack + inference + sovereign edge moat + affiliate flywheel |
+| Phase 1 (0-3 mo) | 50-100k | $80-150M | <$80 | Agent plugins + MCP + KYC affiliates + Travel incentives + edge beta + top-up UX + uncensored |
+| Phase 2 (3-12 mo) | 100-500k | $200-500M | <$40 | Full protocol stack + inference + sovereign edge moat + affiliate flywheel + travel WOM |
 | Phase 3 / Target | 1M HNWI/UHNWI | $1B+ | <$20 | Always-on cyber defense inference + global edge agents |
 
 ## Links
 
+- **Regolith Travel agentic incentives (UHNW/HNWI)**: notes/regolith-travel-agentic-incentives-uhnw.md
 - **MCP on product matrix + developer/affiliate advantage**: notes/regolith-mcp-on-product-matrix-developer-affiliate.md
 - **Advanced growth hacks (Dec 10 2026)**: tables/advanced-growth-hacks-agentic-commerce-dec2026.md
 - **Engineering sketches (code + sequences)**: notes/engineering-sketches-acquisition-topup.md
@@ -92,4 +96,4 @@ This repo is for public discussion and market education. Contributions welcome.
 
 **Not investment advice.** Public OSINT + proposal materials.
 
-Last updated: Dec 10, 2026.
+Last updated: Dec 11, 2026.
