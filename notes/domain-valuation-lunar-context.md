@@ -2,7 +2,7 @@
 
 **Regolith.com** is a premium one-word .com brand with dual resonance: established investment platform and deep association with lunar/space resource utilization.
 
-**Update 10 Dec 2026**: Domain valuation of $10M+ has been confirmed by major domain industry participants with multi-decade track records, including structures associated with Mike Mann (DomainMarket.com, AccurateAppraisals, BuyDomains founder). Mann’s reported sales regularly reach $100k–$200k+ for category-relevant names, and his appraisal systems are widely referenced. Combined with the live US trademark, existing $54M+ volume, and agentic commerce activation, the strategic brand value narrative is strengthened.
+**Update 11 Dec 2026**: Market framing positions strategic valuation **under $10M**. 2026 .com sales remain strong (Escrow.com Q3 record $93.3M, multiple multi-million deals such as Clarity.com $3.5M). Related Regolith.xyz saw unsolicited offers to $145k. Combined with live traction, US trademark, and agentic activation, the brand is positioned as high-quality and acquirable/partnership-grade. See notes/domain-valuation-high-end-device-aso-uhnw.md for traffic optimization and UHNW agent association details.
 
 ## Current Platform Context
 - Live counters (Dec 2026): ~19,839 users, 100 countries, 54,097 purchases, $54M+ value processed.
@@ -15,7 +15,7 @@ Premium one-word .coms in high-relevance categories regularly trade in the multi
 
 - **Regolith.xyz** (related TLD) received multiple offers including $145k and $110k without being actively listed for sale (reported early 2025).
 - **Regolith.ai** listed on Atom marketplace in the low five figures.
-- With accelerating lunar economy (ISRU, habitats, resource extraction) + Regolith.com’s existing financial brand and user base, a strategic valuation of **$10M+** is a reasonable narrative for an end-user or space/finance acquirer. The name directly maps to the foundational material of the cis-lunar economy.
+- With accelerating lunar economy (ISRU, habitats, resource extraction) + Regolith.com’s existing financial brand and user base, a strategic valuation under **$10M** is a reasonable market narrative for an end-user or space/finance acquirer. The name directly maps to the foundational material of the cis-lunar economy.
 
 Active domain industry participants on X (examples for outreach or comps): @domainnamewire (Andrew Allemann), @TheDomains, and broader lists of 300+ domainers circulating in the community.
 
@@ -42,4 +42,4 @@ Current base of ~20k users / $54M provides a solid foundation. Agentic commerce 
 
 This combination of existing traction, agentic rails, and category tailwinds makes a 1M-user / $1B-processed outcome a high-probability scenario within a multi-year horizon, not a distant aspiration.
 
-**Sources**: regolith.com, NASA Science, Y Combinator company pages, SpaceNews, Interlune blog, ICON announcements, Grokipedia, DNJournal domain sales reports, public X domain community, Mike Mann / DomainMarket public sales history.
+**Sources**: regolith.com, NASA Science, Y Combinator company pages, SpaceNews, Interlune blog, ICON announcements, Grokipedia, DNJournal domain sales reports, public X domain community, Escrow.com Domain Investment Index Q3 2026.
