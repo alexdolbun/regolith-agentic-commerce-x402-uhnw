@@ -6,6 +6,8 @@ Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B pr
 
 **Current public stats (Regolith.com, Dec 2026):** ~19,839 users, 100 countries, 54,097 purchases, $54M+ value. Goal of 100k users. AI assistant Paul. U.S. trademark. SpaceX Pre-IPO history. Domain aggressive path to $10M+. Cyber concierge layer added for private / uncensored inference access.
 
+Trajectory: AI datacenter buildout (~50+ GW additions in 2027) + hardware acceleration + accelerating restrictions on OSS/dual-use models (Anthropic/OpenAI policy updates) increase demand for Regolith.com's packaging of vetted flexible GPU and abliterated inference for UHNW/HNWI agents through Q4 2026–Q1 2028 and beyond.
+
 ## Multi-Layer Diagram (updated)
 
 ```mermaid
@@ -42,7 +44,7 @@ flowchart TD
 
 ## New Links
 
-- **Cybersecurity Concierge + GPU / DePIN tables**: notes/cybersecurity-concierge-uhnw-gpu-depin.md and tables/gpu-providers-depin-cyber-concierge.md
+- **Cybersecurity Concierge + GPU / DePIN tables + projections**: notes/cybersecurity-concierge-uhnw-gpu-depin.md and tables/gpu-providers-depin-cyber-concierge.md
 - Domain / ASO aggressive: notes/domain-valuation-high-end-device-aso-uhnw.md
 - Travel incentives: notes/regolith-travel-agentic-incentives-uhnw.md
 - MCP + affiliates: notes/regolith-mcp-on-product-matrix-developer-affiliate.md
