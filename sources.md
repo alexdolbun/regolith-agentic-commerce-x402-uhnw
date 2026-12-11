@@ -1,6 +1,6 @@
-# Sources and Resource Links (Updated Dec 9, 2026)
+# Sources and Resource Links (Updated Dec 11, 2026)
 
-Verified data as of December 8-9, 2026. All figures drawn from public primary sources.
+Verified data as of December 8-11, 2026. All figures drawn from public primary sources.
 
 ## x402 Protocol & Ecosystem
 
@@ -27,6 +27,24 @@ Verified data as of December 8-9, 2026. All figures drawn from public primary so
 - Cyber-tuned variants: Inference.net guides.
 - Millisecond decision models: Supersonic Labs (Julia 1 ~33 ms on M4, SLCMB), Salesforce Engineering (Koa Decisions <50 ms, 30x speedup), Listening Post LP-Decision series (19–58 ms), milliseconds.ai, AWS Strands Decider.
 - Private inference economics: Hot Aisle MI300X pricing, Kazakhstan Data Center Valley / Ekibastuz power costs (~$0.025/kWh class), AMD MI355X analyses.
+
+## GPU Providers & Pricing (Dec 2026)
+
+- Hot Aisle MI300X: $2.99/GPU-hr on-demand, $3.39 monthly bare metal. Sources: computeprices.com, hotaisle.xyz/pricing, getdeploying.com.
+- TensorWave MI300X: from ~$1.71 (quote/custom). Sources: gpus.io, getdeploying.com, gpueconomy.com.
+- Seeweb, DigitalOcean, Paperspace, Runpod, Vultr reserved/spot rates: multiple trackers (getdeploying.com, gpueconomy.com, amcompute.com, cloud-gpus.com).
+- Longer-term reservations common at specialist neoclouds; multi-year negotiated.
+
+## DePIN, x402 Inference & Abliterated
+
+- Venice (Akash-powered private/uncensored), Inference.net (hosted cyber/abliterated), OpenGradient (x402 TEE), Quai/Hashference (x402 Work), AIKEK Model Router, Chutes, Phala, Morse/Silk Compute. Sources: inferencedirectory.xyz, rununcensoredai.com, project sites, X posts (Dec 2026).
+- Akash, io.net, Nosana, Render, Aethir utilization and status: akash.network, deaination.com, greyarealabs.co, orochi.network (Nov–Dec 2026 data).
+
+## Datacenter Buildout & Restriction Trends
+
+- SemiAnalysis and analysts: ~50+ GW net additions outside China in 2027; US capacity trajectory toward 80+ GW. Sources: datacenterfrontier.com, tomtunguz.com, goldmansachs analyses, semi analysis models.
+- Nvidia/AMD hardware acceleration and supply through 2027-2028. Sources: cioreview, futurum, io-fund.com.
+- Restriction acceleration: Anthropic cryptanalysis ban (Dec 2026), OpenAI anti-distillation (Nov 2026), open-weight lobbying, safety policy updates. Sources: aibeat.media, straits times, siliconangle, business-standard, anthropic statements.
 
 ## Regolith Platform
 
