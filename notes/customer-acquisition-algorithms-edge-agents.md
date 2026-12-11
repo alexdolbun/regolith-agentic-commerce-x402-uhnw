@@ -2,6 +2,8 @@
 
 **Goal**: Algorithms that identify, score, and activate high-balance UHNW/HNWI users through their personal AI agents running on the 2026 edge-first hardware landscape (phones, laptops, tablets, home hubs, wearables). Agents bring balances; Regolith provides the settlement + private inference layer.
 
+For the full strategic framing of the high-end consumer electronics compute frontier and how all Regolith.com services must align with distributed, privacy-preserving, low-latency, offline-capable local compute, see notes/edge-first-consumer-electronics-compute-frontier-regolith.md.
+
 ## Edge-First Compute Landscape (Dec 2026) — Must Support
 Successful agentic commerce treats the distributed, privacy-preserving, low-latency, offline-capable edge as the primary compute surface rather than assuming all intelligence is cloud-only.
 
