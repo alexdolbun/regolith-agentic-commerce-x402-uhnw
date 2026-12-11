@@ -50,6 +50,14 @@ Verified data as of December 8-11, 2026. All figures drawn from public primary s
 - Colocation and build costs: Nordic advantages; wholesale rates power-pass-through. Sources: 515engine, dcblueprint, setcoin, arizton portfolios.
 - Huawei Ascend 910C: China market ~$15-28k; rental very low. Sources: SMM, China Chip Stack, tandiu, Reuters HBM notes (2026).
 
+## Edge-First Consumer Electronics & Local AI (2026)
+
+- Flagship phones: iPhone A19 Pro / A20 Pro Neural Engines, Snapdragon 8 Elite / Dimensity 9400 NPUs, Tensor G4, Kirin 9020 DaVinci. Sources: public device announcements, phoneprice360, market.us mobile AI, andbeyond.tech on-device AI 2026.
+- Laptops & workstations: MacBook Pro M4 Max (546 GB/s), Ryzen AI 9 HX 370 (50 TOPS), DGX Spark, Strix Halo. Sources: aliteq local AI benchmarks, presenc.ai local LLM landscape.
+- Spatial / handhelds / hubs: iPad Pro M5, PICO Space Pro, OneXPlayer / GPD / AYANEO Ryzen AI Max+, UGREEN Jetson Thor T5000 home hub (2070 TFLOPS FP4). Sources: public specs and edge AI roundups.
+- Wearables / home network: Anker Soundcore in-memory AI chip, Apple Watch S11 neural engine, LG α8 Gen3, ASUS ROG Rapture NPU + Docker. Sources: manufacturer announcements.
+- Local AI principles: Edge RAG, on-device SLMs, privacy-preserving offline inference. Sources: thinkia sovereign models, phala confidential edge AI, iterate.ai private edge.
+
 ## Regolith Platform
 
 - Homepage counters: ~19,838 users, 100 countries, 54,097 purchases, $54M+. Source: regolith.com.
