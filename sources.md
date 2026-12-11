@@ -34,17 +34,21 @@ Verified data as of December 8-11, 2026. All figures drawn from public primary s
 - TensorWave MI300X: from ~$1.71 (quote/custom). Sources: gpus.io, getdeploying.com, gpueconomy.com.
 - Seeweb, DigitalOcean, Paperspace, Runpod, Vultr reserved/spot rates: multiple trackers (getdeploying.com, gpueconomy.com, amcompute.com, cloud-gpus.com).
 - Longer-term reservations common at specialist neoclouds; multi-year negotiated.
+- Purchase prices (opportunistic/secondary): H100/H200 ~$25-35k, B200 ~$55-70k, MI300X ~$22-30k. Sources: brandmediaworks, aliteq, gatewellusa, gpupoet, cc ir hardware models (Dec 2026).
 
 ## DePIN, x402 Inference & Abliterated
 
 - Venice (Akash-powered private/uncensored), Inference.net (hosted cyber/abliterated), OpenGradient (x402 TEE), Quai/Hashference (x402 Work), AIKEK Model Router, Chutes, Phala, Morse/Silk Compute. Sources: inferencedirectory.xyz, rununcensoredai.com, project sites, X posts (Dec 2026).
 - Akash, io.net, Nosana, Render, Aethir utilization and status: akash.network, deaination.com, greyarealabs.co, orochi.network (Nov–Dec 2026 data).
 
-## Datacenter Buildout & Restriction Trends
+## Datacenter Buildout, Arctic Power & Restriction Trends
 
 - SemiAnalysis and analysts: ~50+ GW net additions outside China in 2027; US capacity trajectory toward 80+ GW. Sources: datacenterfrontier.com, tomtunguz.com, goldmansachs analyses, semi analysis models.
 - Nvidia/AMD hardware acceleration and supply through 2027-2028. Sources: cioreview, futurum, io-fund.com.
 - Restriction acceleration: Anthropic cryptanalysis ban (Dec 2026), OpenAI anti-distillation (Nov 2026), open-weight lobbying, safety policy updates. Sources: aibeat.media, straits times, siliconangle, business-standard, anthropic statements.
+- Arctic/Nordic power: Iceland €0.03-0.05/kWh, Norway €0.04-0.07/kWh (geothermal/hydro). Sources: clusterbid.com, scienceshot.com, dcmarketinsights, eurostat H1 2026 summaries.
+- Colocation and build costs: Nordic advantages; wholesale rates power-pass-through. Sources: 515engine, dcblueprint, setcoin, arizton portfolios.
+- Huawei Ascend 910C: China market ~$15-28k; rental very low. Sources: SMM, China Chip Stack, tandiu, Reuters HBM notes (2026).
 
 ## Regolith Platform
 
