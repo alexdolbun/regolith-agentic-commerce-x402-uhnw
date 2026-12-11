@@ -1,6 +1,6 @@
 # Regolith.com Cybersecurity Concierge for UHNWIs / HNWIs
 
-**Date: 11 December 2026** (iteration with trajectory projections)
+**Date: 11 December 2026** (iteration with trajectory projections + hardware investment scenarios)
 
 ## Thesis
 Regolith.com acts as the trusted **business development and sales layer** (not R&D) for UHNWIs and HNWIs who are tired of refusals, bans, and blocks from Anthropic, OpenAI, and similar providers. We provide a special **Cybersecurity provider / concierge** experience: clients complete simple KYC and top up balance in stablecoins on key networks (TRX / TRC20, BNB / BEP20, ETH / ERC20, SOL, etc.). Regolith settles internally and routes to carefully selected, affordable, flexible GPU capacity and inference endpoints that support abliterated / uncensored / cyber-defense models popular and vetted by the open-source cybersecurity community.
@@ -10,17 +10,28 @@ We innovate in packaging, trust, multi-rail top-up, and access for high-net-wort
 ## Macro Trajectory: AI Datacenter Buildout + Restriction Acceleration
 Crazy AI datacenter buildout continues (SemiAnalysis and others project ~50+ GW net additions outside China in 2027 alone, with total US capacity potentially approaching 80+ GW by end-2027). Hardware production is accelerating (Nvidia Vera Rubin ramp, AMD MI355X/MI455X, substrate/packaging expansions targeting 2027-2028). At the same time, restrictions on OSS AI models and dual-use workloads are accelerating: Anthropic banned cryptanalysis use of Claude (Dec 2026), OpenAI strengthened anti-distillation clauses (Nov 2026), industry lobbying against open-weight "kill switches," and broader safety/policy pressure from labs and governments.
 
-This creates sustained demand for private, reduced-refusal, cyber-defense inference on flexible hardware. UHNWIs/HNWIs and their agents will increasingly route around mainstream blocks via trusted concierge layers like Regolith.com.
+This creates sustained demand for private, reduced-refusal, cyber-defense inference on flexible hardware. UHNWIs/HNWIs and their agents will increasingly route around mainstream blocks via trusted concierge layers like Regolith.com. Post-AI stock crash creates opportunistic buying windows for hardware and DC space (AWS post-dot-com style), especially with Chinese production ramping.
 
 ### Illustrative Projections (directional, not financial forecasts)
-- **Q4 2026**: HotAisle-style monthly + on-demand dominates short-term; early x402 inference endpoints mature; Anthropic/OpenAI restriction signals increase UHNW interest in Regolith.com cyber concierge.
-- **Q1 2027**: Datacenter capacity additions accelerate; more reserved capacity (3-12 months) becomes available at specialist neoclouds; abliterated models (DeepSeek/Kimi cyber variants, community OSS) gain further traction on vetted providers.
-- **Q2 2027**: Hardware production (Blackwell Ultra / Rubin / MI355X class) eases some supply constraints; Regolith.com settlement engine handles higher volumes of TRX/BNB/ETH/SOL top-ups as agent mandates grow.
+- **Q4 2026**: HotAisle-style monthly + on-demand dominates short-term; early x402 inference endpoints mature; Anthropic/OpenAI restriction signals increase UHNW interest in Regolith.com cyber concierge. Secondary GPU discounts appear.
+- **Q1 2027**: Datacenter capacity additions accelerate; more reserved capacity (3-12 months) becomes available at specialist neoclouds; abliterated models (DeepSeek/Kimi cyber variants, community OSS) gain further traction on vetted providers. Opportunistic Arctic placements.
+- **Q2 2027**: Hardware production (Blackwell Ultra / Rubin / MI355X class) eases some supply constraints; Regolith.com settlement engine handles higher volumes of TRX/BNB/ETH/SOL top-ups as agent mandates grow. Chinese hardware discounts deepen.
 - **Q3 2027**: Peak buildout year pressure; longer-term bookings (1-3 years) more common for capacity security; DePIN utilization improves on transparent networks (Akash etc.).
 - **Q4 2027**: Inference revenue potential rises sharply with new capacity (analysts project multi-hundred-billion inference opportunity); Regolith.com brand associated with reliable private cyber access for UHNW agents.
 - **Q1 2028**: Supply catches further; multi-year (5-10 year class) negotiated capacity more available from industry players; OSS community + industry-backed abliterated inference becomes standard alternative to blocked mainstream paths.
 
 Regolith.com captures distribution advantage by remaining the KYC + multi-rail settlement + trusted routing layer throughout.
+
+## Hardware Investments for 1,000 Concurrent UHNW/HNWI Users (Arctic / Cheap Power)
+
+Detailed scenarios for buying and placing hardware under management in Arctic or other super-affordable electricity regions (Iceland, Norway, etc.) with high-class, secure datacenters. Covers Nvidia CUDA, Huawei CANN, AMD options. Priority on agentic speed (sub-hours/sub-days decisions). Includes current (Dec 2026) and 2027-2030 market views, leveraging post-crash discounts and Chinese production ramp.
+
+See full tables and calculations: **tables/hardware-investment-1000-concurrent-arctic-scenarios.md**
+
+Key directional numbers (Dec 2026 opportunistic):
+- Capex for ~128 GPUs (base for 1,000 concurrent optimized long-context): **$2M–4.5M** depending on Nvidia/AMD/Huawei mix.
+- Annual power in Arctic: **$60k–100k** (negligible).
+- Fastest: Rent-first on vetted providers while buying secondary dips for Arctic placement.
 
 ## Top-up & Settlement on Regolith.com
 - Clients KYC once (Veriff 5-min flow).
@@ -89,8 +100,8 @@ Many pure x402 inference endpoints are still maturing. Regolith.com can aggregat
 - Want access to OSS-vetted models (DeepSeek abliterated, Kimi cyber ranges, community tools) on private or flexible hardware.
 - Prefer one trusted brand (Regolith.com) for KYC, multi-network stablecoin top-up (TRX/BNB/ETH/SOL), and settlement rather than managing dozens of providers.
 - Agents can initiate top-ups and inference calls under mandates.
-- Trajectory of datacenter buildout + restriction acceleration increases the value of this packaging layer through 2027-2028 and beyond.
+- Trajectory of datacenter buildout + restriction acceleration + post-crash hardware opportunities increases the value of this packaging layer through 2027-2030 and beyond.
 
 Regolith innovates in the client experience, trust layer, and rails. Compute and models stay with specialist providers and the OSS community.
 
-See tables/uncensored-cybersecurity-and-decision-models.md and notes/why-agents-choose-regolith-uncensored-inference.md.
+See tables/uncensored-cybersecurity-and-decision-models.md, notes/why-agents-choose-regolith-uncensored-inference.md, and tables/hardware-investment-1000-concurrent-arctic-scenarios.md.
