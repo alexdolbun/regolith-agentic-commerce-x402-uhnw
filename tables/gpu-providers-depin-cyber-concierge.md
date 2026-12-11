@@ -1,8 +1,8 @@
 # Tables: GPU Providers, DePIN Inference & Rentals for Cybersecurity Concierge
 
-**Date: 11 December 2026** (expanded with trajectory)
+**Date: 11 December 2026** (expanded with trajectory + hardware investment link)
 
-See full narrative, projections (Q4 2026–Q1 2028+), and caution notes in notes/cybersecurity-concierge-uhnw-gpu-depin.md.
+See full narrative, projections (Q4 2026–Q1 2028+), caution notes, and hardware investment scenarios in notes/cybersecurity-concierge-uhnw-gpu-depin.md and tables/hardware-investment-1000-concurrent-arctic-scenarios.md.
 
 Regolith.com provides the client-facing KYC, multi-stablecoin top-up (TRX/BNB/ETH/SOL/etc.), and settlement layer; underlying providers are selected for quality and OSS/industry alignment. Not R&D — business development and sales innovation for UHNW/HNWI access.
 
@@ -50,3 +50,5 @@ Longer 5–10 year bookings are negotiated; monthly and 1–3 year are common en
 | Lium | Abliterated-friendly | Crypto |
 
 **Disclaimer**: Prices and capabilities change rapidly. Always verify current terms, hardware provenance, and compliance. Prefer OSS community and big industry players. Regolith.com settlement engine on multi-network stables supports the concierge flow for UHNWIs/HNWIs.
+
+For hardware investment scenarios (1,000 concurrent, Arctic buy/place, Nvidia/AMD/Huawei, 2027-2030 views): tables/hardware-investment-1000-concurrent-arctic-scenarios.md
