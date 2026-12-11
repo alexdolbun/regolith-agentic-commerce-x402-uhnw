@@ -1,12 +1,12 @@
-# Regolith.com Agentic Commerce Activation (x402 + Private Inference + MCP + Travel + Aggressive Domain/ASO + Cyber Concierge)
+# Regolith.com Agentic Commerce Activation (x402 + Private Inference + MCP + Travel + Aggressive Domain/ASO + Cyber Concierge + Edge-First)
 
 **Public OSS** by Aleksei Dolgikh (@alexdolbun) for Denis Karzhemankin / Regolith.com.
 
-Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce, private uncensored / cybersecurity-enabled inference, MCP, Travel incentives, aggressive domain/ASO, and a **Cybersecurity Concierge** for UHNWIs tired of mainstream refusals — with KYC + multi-network stablecoin top-up (TRX/BNB/ETH/SOL) and settlement to vetted GPU / DePIN providers running OSS-vetted abliterated models.
+Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce, private uncensored / cybersecurity-enabled inference, MCP, Travel incentives, aggressive domain/ASO, a **Cybersecurity Concierge** for UHNWIs tired of mainstream refusals, and full support for the **edge-first high-end consumer electronics compute frontier** — with KYC + multi-network stablecoin top-up (TRX/BNB/ETH/SOL) and settlement to vetted GPU / DePIN providers running OSS-vetted abliterated models.
 
-**Current public stats (Regolith.com, Dec 2026):** ~19,839 users, 100 countries, 54,097 purchases, $54M+ value. Goal of 100k users. AI assistant Paul. U.S. trademark. SpaceX Pre-IPO history. Domain aggressive path to $10M+. Cyber concierge layer added for private / uncensored inference access.
+**Current public stats (Regolith.com, Dec 2026):** ~19,839 users, 100 countries, 54,097 purchases, $54M+ value. Goal of 100k users. AI assistant Paul. U.S. trademark. SpaceX Pre-IPO history. Domain aggressive path to $10M+. Cyber concierge layer added for private / uncensored inference access. Edge-first alignment for local privacy, latency, and offline capability on 2026 flagship phones, laptops, spatial devices, handhelds, home hubs, wearables, TVs, and routers.
 
-Trajectory: AI datacenter buildout (~50+ GW additions in 2027) + hardware acceleration + accelerating restrictions on OSS/dual-use models (Anthropic/OpenAI policy updates) + post-AI stock crash opportunistic hardware/DC buying (Chinese production ramp) increase demand for Regolith.com's packaging of vetted flexible GPU and abliterated inference for UHNW/HNWI agents through Q4 2026–Q1 2028 and beyond.
+Trajectory: AI datacenter buildout (~50+ GW additions in 2027) + hardware acceleration + accelerating restrictions on OSS/dual-use models (Anthropic/OpenAI policy updates) + post-AI stock crash opportunistic hardware/DC buying (Chinese production ramp) + rising edge NPU/local AI capability increase demand for Regolith.com's hybrid packaging (local edge decision + private vetted capacity) of flexible GPU and abliterated inference for UHNW/HNWI agents through Q4 2026–Q1 2028 and beyond.
 
 ## Multi-Layer Diagram (updated)
 
@@ -16,7 +16,7 @@ flowchart TD
         Muse[Meta Muse]
         Grok[Grok Bot]
         Hermes[Hermes]
-        Edge[Edge Agents]
+        Edge[Edge Agents on Phones / Laptops / Hubs / Wearables]
     end
 
     subgraph Protocols["Protocols"]
@@ -40,16 +40,19 @@ flowchart TD
     Agents --> MCP --> x402 --> Decision --> Uncensored --> Concierge
     KYC --> TopUp --> Settlement --> Concierge
     Concierge --> Products
+    Edge -.->|local first| Decision
 ```
 
 ## New Links
 
+- **Edge-First High-End Consumer Electronics Compute Frontier**: notes/edge-first-consumer-electronics-compute-frontier-regolith.md
 - **Cybersecurity Concierge + GPU / DePIN tables + projections + hardware investment scenarios (1,000 concurrent Arctic)**: notes/cybersecurity-concierge-uhnw-gpu-depin.md, tables/gpu-providers-depin-cyber-concierge.md, and tables/hardware-investment-1000-concurrent-arctic-scenarios.md
 - Domain / ASO aggressive: notes/domain-valuation-high-end-device-aso-uhnw.md
 - Travel incentives: notes/regolith-travel-agentic-incentives-uhnw.md
 - MCP + affiliates: notes/regolith-mcp-on-product-matrix-developer-affiliate.md
 - Growth plan: notes/growth-hacking-plan-1m-users-1b-volume.md
 - Uncensored models table: tables/uncensored-cybersecurity-and-decision-models.md
+- Edge agents acquisition: notes/customer-acquisition-algorithms-edge-agents.md
 
 This repo is for public discussion. **Not investment advice.**
 
