@@ -1,6 +1,6 @@
-# Sources and Resource Links (Updated Dec 11, 2026)
+# Sources and Resource Links (Updated Dec 13, 2026)
 
-Verified data as of December 8-11, 2026. All figures drawn from public primary sources.
+Verified data as of December 8-13, 2026. All figures drawn from public primary sources.
 
 ## x402 Protocol & Ecosystem
 
@@ -58,10 +58,26 @@ Verified data as of December 8-11, 2026. All figures drawn from public primary s
 - Wearables / home network: Anker Soundcore in-memory AI chip, Apple Watch S11 neural engine, LG α8 Gen3, ASUS ROG Rapture NPU + Docker. Sources: manufacturer announcements.
 - Local AI principles: Edge RAG, on-device SLMs, privacy-preserving offline inference. Sources: thinkia sovereign models, phala confidential edge AI, iterate.ai private edge.
 
-## Regolith Platform
+## Regolith Platform (core)
 
 - Homepage counters: ~19,838 users, 100 countries, 54,097 purchases, $54M+. Source: regolith.com.
 - 100k user goal, Paul AI, trademark, 5-year anniversary. Sources: regolith.com/news.
+
+## UnicornsMap / Regolith Investment Platform Profile (Dec 2026 update)
+
+Full structured profile with sources: notes/unicornsmap-regolith-investment-platform-profile-update-dec2026.md
+
+Key primary sources:
+- 5th anniversary & metrics: https://regolith.com/news/regolith-5-years-156
+- 100k user goal & referral: https://regolith.com/news/regolith-community-feedback-2026-132
+- Paul AI assistant: https://regolith.com/news/paul-ai-financial-assistant-145
+- Regolith Cards: https://regolith.com/news/regolith-cards-cashback-december-2026-190
+- SEC Form D / CIK 0001926348: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001926348
+- FormDs summary: https://www.formds.com/issuers/regolith-capital-statutory-trust
+- LEI 254900G8FHYOKDERJN13: https://lei.bloomberg.com/leis/view/254900G8FHYOKDERJN13
+- Tracxn (unfunded): https://tracxn.com/d/companies/regolith-investment-platform
+- Current UnicornsMap radar: https://unicornsmap.com/radar/regolith
+- Trustpilot (mixed reviews): https://www.trustpilot.com/review/regolith.com
 
 ## Domain, Lunar & Grokipedia
 
