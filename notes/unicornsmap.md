@@ -9,6 +9,9 @@ Regolith is featured as a Top Partner on UnicornsMap.com $UM-Radar.
 **Detailed profile update for UnicornsMap (investment platform facts, team, products, growth, 2027–2028 outlook, sources):**  
 notes/unicornsmap-regolith-investment-platform-profile-update-dec2026.md
 
+**Dubai Apes BAYC Meetup 13 Dec 2026 (CEO Denis Kerzhemankin attendance, attendee mapping, high-quality image URLs):**  
+notes/dubai-apes-bayc-meetup-dec13-2026-regolith-ceo.md
+
 Creator: @alexdolbun  
 Related: https://github.com/UnicornsMap-com/UM-Radar
 
