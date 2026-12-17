@@ -45,6 +45,7 @@ flowchart TD
 
 ## New Links
 
+- **Cyber inference ROI v2 — throughput-first model, measured B300/MI300X anchors, abliterated host table, on-demand contract ladder for sub-$1M cold start (Dec 17 2026)**: notes/regolith-cyber-inference-roi-v2-throughput-first-ondemand-contracts-dec2026.md
 - **DeepSeek V4.1 Flash 1214 Abliterated / Uncensored Cyber Inference ROI + Cold-Start On-Demand (sub-$1M path, Dec 17 2026)**: notes/deepseek-v41-flash-1214-abliterated-cyber-inference-roi-coldstart-dec2026.md
 - **UnicornsMap.com Investment Platform Profile Update (team, metrics, products, growth, 2027–2028 outlook + sources)**: notes/unicornsmap-regolith-investment-platform-profile-update-dec2026.md (see also notes/unicornsmap.md)
 - **Edge-First High-End Consumer Electronics Compute Frontier**: notes/edge-first-consumer-electronics-compute-frontier-regolith.md

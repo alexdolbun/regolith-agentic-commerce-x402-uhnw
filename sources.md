@@ -91,5 +91,58 @@ Key primary sources:
 
 - Hot Aisle MI300X ~$2.99/GPU-hr. Kazakhstan DC Valley ~$0.025/kWh.
 - DeepSeek V4.1 Flash 1214 cold-start on-demand ROI note: notes/deepseek-v41-flash-1214-abliterated-cyber-inference-roi-coldstart-dec2026.md
+## Cyber Inference ROI v2 (throughput-first, on-demand contracts) - Dec 17 2026
+
+Full note: notes/regolith-cyber-inference-roi-v2-throughput-first-ondemand-contracts-dec2026.md
+
+GPU rental and purchase:
+- Hot Aisle pricing: https://hotaisle.xyz/pricing
+- Hot Aisle 8x MI300X: https://gpufinder.dev/gpu/mi300x/8x
+- Hot Aisle MI300X rates: https://computeprices.com/providers/hotaisle/gpus/mi300x
+- Hot Aisle specs: https://hpcproviders.com/hot-aisle
+- Hot Aisle tracked price: https://gpueconomy.com/providers/hotaisle/mi300x
+- Hot Aisle inventory: https://gpuperhour.com/providers/hot-aisle/mi300x
+- MI300X market: https://aicomputetracker.com/gpu-rental-prices/mi300x
+- MI300X/MI355X pricing review: https://www.spheron.network/blog/amd-mi300x-mi355x-pricing-2026
+- B300 offers: https://gpucloudadvisors.com/b300-cloud-pricing
+- B300 price census: https://datacentercensus.com/gpu-prices/b300
+- B300 listings: https://gpuledger.dev/gpus/b300
+- B300 median: https://computecensus.com/gpu-prices/b300
+- GPU market: https://everymegawatt.com/gpu-prices
+- B300 cloud prices: https://www.amcompute.com/gpu-cloud-prices/b300
+- B300 provider index: https://savrn.com/ai-index/pricing/gpus/b300
+- B300 pricing guide: https://www.thundercompute.com/blog/nvidia-b300-pricing
+- Rent/buy break-even: https://tech-insider.org/nvidia-blackwell-gpu-pricing
+
+Throughput anchors:
+- InferenceX B300: https://inferencex.semianalysis.com/run/deepseek-v41-flash-on-b300
+- InferenceX MI300X: https://inferencex.semianalysis.com/run/deepseek-v41-flash-on-mi300x
+- InferenceX B300 vs MI300X (R1): https://inferencex.semianalysis.com/compare/deepseek-r1-b300-vs-mi300x
+- 8xB300 vLLM vs DeepInfer: https://dev.to/kbespalov/deepseek-v41-flash-on-8xb300-vllm-vs-deepinfer-600k-tokenss-3jl9
+- Zyphra MI300X optimization: https://www.zyphra.com/our-work/optimizing-deepseek-v4.1-flash-on-amd-mi300x
+- OpenZeka DGX B300 benchmark: https://whitepapers.openzeka.com/llm-inference-benchmarks/deepseek-v4-1-flash/dgx-b300/fp8-vllm-tp4-spec3
+- 2xB300 local performance: https://llamaperf.com/gpu/b300-288gb?sort=fastest-pp
+- Baseten DeepSeek Ultrafast: https://www.gptunnel.ru/en/blog/deepseek-ultrafast-inference
+- Moreh 8x MI300X EP: https://moreh.io/technical-report/21k-output-tokens-per-second-deepseek-inference-on-amd-instinct-mi300x-gpus-with-expert-parallelism-251113
+- AA-AgentPerf per-MW: https://www.linkedin.com/posts/artificial-analysis_weve-added-deepseek-v41-flash-to-aa-agentperf-activity-7516228362860933121-CVex
+
+API and abliterated host prices:
+- Official Flash pricing: https://tools.its-tahir.com/models/deepseek-v4-1-flash
+- DeepSeek API pricing: https://www.morphllm.com/deepseek-api
+- Peak/off-peak: https://aiapiprices.com/deepseek-v4-1-flash-pricing
+- Router-by-router: https://www.spheron.network/blog/deepseek-v4-1-flash-pricing-api-vs-a-fixed-price-plan-2026
+- OpenRouter median: https://llmbenchmark.ai/pricing/deepseek/deepseek-v4-1-flash
+- LinkModel rates: https://www.linkmodel.ai/blog/deepseek-v4-1-flash-api-pricing
+- Silk models: https://platform.silkcompute.com/models and https://silkcompute.com/models
+- Uncensored provider survey: https://gofranz.com/blog/uncensored-deepseek-v4-1-flash-providers
+- Uncensored price board: https://uncensoredbench.com/pricing
+- AnonRouter: https://anonrouter.ai/models/deepseek/deepseek-v4.1-flash-uncensored
+- OpenUncensored: https://pricepertoken.com/pricing-page/model/openuncensored-deepseek-v4.1-flash-uncensored
+- Uncensored provider list: https://www.jahanzaib.ai/models/deepseek/deepseek-v4.1-flash-uncensored
+- CoralBricks route: https://trustedrouter.com/models/coralbricks/deepseek-v4.1-flash-abliterated
+- OrcaCyber: https://www.orcarouter.ai/models/orca/orcacyber-flash-1.0
+- UplinkSwitch: https://uplinkswitch.ai/models/deepseek-v4.1-flash-abliterated
+- Outrun: https://outrun.to/model/deepseek-v4.1-flash-abliterated
+- Abliterator roundup: https://abliterator.ai/blog/best-uncensored-llm-apis-2026
 
 All data is public OSINT. Not investment advice.
