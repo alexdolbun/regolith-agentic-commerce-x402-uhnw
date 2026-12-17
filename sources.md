@@ -1,6 +1,6 @@
-# Sources and Resource Links (Updated Dec 13, 2026)
+# Sources and Resource Links (Updated Dec 17, 2026)
 
-Verified data as of December 8-13, 2026. All figures drawn from public primary sources.
+Verified data as of December 8-17, 2026. All figures drawn from public primary sources.
 
 ## x402 Protocol & Ecosystem
 
@@ -23,6 +23,7 @@ Verified data as of December 8-13, 2026. All figures drawn from public primary s
 ## Uncensored / RLed Cybersecurity Models + Decision Models
 
 - DeepSeek V4.1 Flash 1017 Abliterated/Uncensored: Hugging Face OpenUncensored, UnleashedAPI, Abliterator.ai, modelgrep.com, Obscurify.ai refusal benchmark (Dec 2026). JailbreakBench 94%→1%, MMLU preserved.
+- DeepSeek V4.1 Flash 1214 (Dec 14 2026 checkpoint) + abliterated variants for cyber/agentic: NEAR AI TEE defensive security evaluation, Lutheos, Unlid, Boundless, Silk-style hosts. See dedicated note notes/deepseek-v41-flash-1214-abliterated-cyber-inference-roi-coldstart-dec2026.md.
 - Kimi K3.1 Pro cyber capabilities: Reuters (Moonshot filtering), AISI/Dealroom (open-weight matches June frontier at ~$42/run), independent evaluations.
 - Cyber-tuned variants: Inference.net guides.
 - Millisecond decision models: Supersonic Labs (Julia 1 ~33 ms on M4, SLCMB), Salesforce Engineering (Koa Decisions <50 ms, 30x speedup), Listening Post LP-Decision series (19–58 ms), milliseconds.ai, AWS Strands Decider.
@@ -30,11 +31,12 @@ Verified data as of December 8-13, 2026. All figures drawn from public primary s
 
 ## GPU Providers & Pricing (Dec 2026)
 
-- Hot Aisle MI300X: $2.99/GPU-hr on-demand, $3.39 monthly bare metal. Sources: computeprices.com, hotaisle.xyz/pricing, getdeploying.com.
+- Hot Aisle MI300X: $2.99/GPU-hr on-demand (1-4× VMs, per-minute), $3.39 monthly bare metal 8×. Sources: computeprices.com, hotaisle.xyz/pricing, getdeploying.com.
+- NVIDIA B300 8× on-demand: ~$60–72/hr lowest verified (Civo, Latitude, Shadeform); median higher. Sources: gpuledger.dev, lmhq.ai, gpuhour.com, getdeploying.com (Dec 17 2026).
 - TensorWave MI300X: from ~$1.71 (quote/custom). Sources: gpus.io, getdeploying.com, gpueconomy.com.
 - Seeweb, DigitalOcean, Paperspace, Runpod, Vultr reserved/spot rates: multiple trackers (getdeploying.com, gpueconomy.com, amcompute.com, cloud-gpus.com).
-- Longer-term reservations common at specialist neoclouds; multi-year negotiated.
-- Purchase prices (opportunistic/secondary): H100/H200 ~$25-35k, B200 ~$55-70k, MI300X ~$22-30k. Sources: brandmediaworks, aliteq, gatewellusa, gpupoet, cc ir hardware models (Dec 2026).
+- Longer-term reservations common at specialist neoclouds; multi-year negotiated. Pure on-demand preferred for cold start.
+- Purchase prices (opportunistic/secondary): H100/H200 ~$25-35k, B200 ~$55-70k, MI300X ~$22-30k, 8× B300 systems $300k–700k+. Sources: brandmediaworks, aliteq, gatewellusa, gpupoet, cc ir hardware models (Dec 2026).
 
 ## DePIN, x402 Inference & Abliterated
 
@@ -88,5 +90,6 @@ Key primary sources:
 ## Private Inference
 
 - Hot Aisle MI300X ~$2.99/GPU-hr. Kazakhstan DC Valley ~$0.025/kWh.
+- DeepSeek V4.1 Flash 1214 cold-start on-demand ROI note: notes/deepseek-v41-flash-1214-abliterated-cyber-inference-roi-coldstart-dec2026.md
 
 All data is public OSINT. Not investment advice.
