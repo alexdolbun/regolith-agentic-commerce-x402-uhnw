@@ -52,9 +52,10 @@ flowchart TD
 - Travel incentives: notes/regolith-travel-agentic-incentives-uhnw.md
 - MCP + affiliates: notes/regolith-mcp-on-product-matrix-developer-affiliate.md
 - Growth plan: notes/growth-hacking-plan-1m-users-1b-volume.md
+- 2027-2030 prognosis v2 (scenarios, gates, capex reconciliation): notes/prognosis-2027-2030-1m-users-1b-volume.md + tables/prognosis-and-roi.md (`bun scripts/prognosis-model.ts`)
 - Uncensored models table: tables/uncensored-cybersecurity-and-decision-models.md
 - Edge agents acquisition: notes/customer-acquisition-algorithms-edge-agents.md
 
 This repo is for public discussion. **Not investment advice.**
 
-Last updated: Dec 13, 2026.
+Last updated: Dec 17, 2026.
