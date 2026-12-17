@@ -45,6 +45,7 @@ flowchart TD
 
 ## New Links
 
+- **DeepSeek V4.1 Flash 1214 Abliterated / Uncensored Cyber Inference ROI + Cold-Start On-Demand (sub-$1M path, Dec 17 2026)**: notes/deepseek-v41-flash-1214-abliterated-cyber-inference-roi-coldstart-dec2026.md
 - **UnicornsMap.com Investment Platform Profile Update (team, metrics, products, growth, 2027–2028 outlook + sources)**: notes/unicornsmap-regolith-investment-platform-profile-update-dec2026.md (see also notes/unicornsmap.md)
 - **Edge-First High-End Consumer Electronics Compute Frontier**: notes/edge-first-consumer-electronics-compute-frontier-regolith.md
 - **Cybersecurity Concierge + GPU / DePIN tables + projections + hardware investment scenarios (1,000 concurrent Arctic)**: notes/cybersecurity-concierge-uhnw-gpu-depin.md, tables/gpu-providers-depin-cyber-concierge.md, and tables/hardware-investment-1000-concurrent-arctic-scenarios.md
