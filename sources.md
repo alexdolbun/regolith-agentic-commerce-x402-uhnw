@@ -1,6 +1,6 @@
-# Sources and Resource Links (Updated Dec 17, 2026)
+# Sources and Resource Links (Updated Dec 18, 2026)
 
-Verified data as of December 8-17, 2026. All figures drawn from public primary sources.
+Verified data as of December 8-18, 2026. All figures drawn from public primary sources.
 
 ## x402 Protocol & Ecosystem
 
@@ -59,6 +59,13 @@ Verified data as of December 8-17, 2026. All figures drawn from public primary s
 - Spatial / handhelds / hubs: iPad Pro M5, PICO Space Pro, OneXPlayer / GPD / AYANEO Ryzen AI Max+, UGREEN Jetson Thor T5000 home hub (2070 TFLOPS FP4). Sources: public specs and edge AI roundups.
 - Wearables / home network: Anker Soundcore in-memory AI chip, Apple Watch S11 neural engine, LG α8 Gen3, ASUS ROG Rapture NPU + Docker. Sources: manufacturer announcements.
 - Local AI principles: Edge RAG, on-device SLMs, privacy-preserving offline inference. Sources: thinkia sovereign models, phala confidential edge AI, iterate.ai private edge.
+
+## Multi-Stablecoin Leverage & CHF Ecosystem (Dec 2026)
+
+- ZCHF (Frankencoin): crypto-collateralized CHF stable, ~$35-41M supply, multi-chain, oracle-free. Sources: https://frankencoin.com/ , https://pharos.watch/stablecoin/zchf-frankencoin/ , https://defillama.com/stablecoin/frankencoin , https://app.rwa.xyz/assets/ZCHF
+- Other CHF: VCHF, CHFAU, CHFm, institutional CHFD sandbox (UBS et al.). https://pharos.watch/stablecoins/chf/ , https://www.diadata.org/map/global-stablecoins/currency/chf/
+- Strong ecosystem: USDT ~$171B, USDC ~$69B, DAI/USDS, EURC, RLUSD etc. Total market ~$278-281B. https://stablecoinbeat.com/tracker/ , https://defillama.com/stablecoins , https://www.blocfolio.com/best/stablecoins
+- Roadmap note integrating leverage + probability engine: notes/regolith-agentic-activation-roadmap-2027-2031-multi-stablecoin-leverage-probability-engine-dec2026.md
 
 ## Regolith Platform (core)
 
