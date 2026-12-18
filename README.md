@@ -45,6 +45,7 @@ flowchart TD
 
 ## New Links
 
+- **Easy Leverage Options — High-quality tables for multi-stablecoin (ZCHF Savings, Aave, Morpho, Regolith USDT/cards/funds)**: notes/easy-leverage-options-multi-stablecoin-regolith-agentic-dec2026.md
 - **2027-2031+ Agentic Activation Roadmap — Multi-Stablecoin Leverage ($ZCHF/$CHF + strong ecosystem stables) + Probability Engine on UnicornsMap.com**: notes/regolith-agentic-activation-roadmap-2027-2031-multi-stablecoin-leverage-probability-engine-dec2026.md
 - **Cyber inference ROI v2 — throughput-first model, measured B300/MI300X anchors, abliterated host table, on-demand contract ladder for sub-$1M cold start (Dec 17 2026)**: notes/regolith-cyber-inference-roi-v2-throughput-first-ondemand-contracts-dec2026.md
 - **DeepSeek V4.1 Flash 1214 Abliterated / Uncensored Cyber Inference ROI + Cold-Start On-Demand (sub-$1M path, Dec 17 2026)**: notes/deepseek-v41-flash-1214-abliterated-cyber-inference-roi-coldstart-dec2026.md
