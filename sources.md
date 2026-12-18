@@ -66,10 +66,11 @@ Verified data as of December 8-18, 2026. All figures drawn from public primary s
 - Other CHF: VCHF, CHFAU, CHFm, institutional CHFD sandbox (UBS et al.). https://pharos.watch/stablecoins/chf/ , https://www.diadata.org/map/global-stablecoins/currency/chf/
 - Strong ecosystem: USDT ~$171B, USDC ~$69B, DAI/USDS, EURC, RLUSD etc. Total market ~$278-281B. https://stablecoinbeat.com/tracker/ , https://defillama.com/stablecoins , https://www.blocfolio.com/best/stablecoins
 - Roadmap note integrating leverage + probability engine: notes/regolith-agentic-activation-roadmap-2027-2031-multi-stablecoin-leverage-probability-engine-dec2026.md
-- Easy leverage options (high-quality tables): notes/easy-leverage-options-multi-stablecoin-regolith-agentic-dec2026.md
+- Easy leverage options (expanded high-quality tables: ZCHF Savings, Aave, Morpho, Spark/Sky, Compound, Regolith-native): notes/easy-leverage-options-multi-stablecoin-regolith-agentic-dec2026.md
 - ZCHF Savings: https://frankencoin.com/use-cases/save-in-chf , https://docs.frankencoin.com/savings
 - Morpho yields: https://morphowatch.com/stablecoins/ , https://morphowatch.com/yields/
-- Aave / DeFi: https://stablecoinbeat.com/statistics/defi/ , https://defillama.com/yields
+- Aave / DeFi: https://aavetracker.com/ , https://stablecoinbeat.com/statistics/defi/ , https://defillama.com/yields
+- Spark / Sky savings: https://data.spark.finance/savings
 
 ## Regolith Platform (core)
 
