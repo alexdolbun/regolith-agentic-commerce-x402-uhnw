@@ -2,7 +2,7 @@
 
 **Public OSS** by Aleksei Dolgikh (@alexdolbun) for Denis Karzhemankin / Regolith.com.
 
-Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce, private uncensored / cybersecurity-enabled inference, MCP, Travel incentives, aggressive domain/ASO, a **Cybersecurity Concierge** for UHNWIs tired of mainstream refusals, and full support for the **edge-first high-end consumer electronics compute frontier** — with KYC + multi-network stablecoin top-up (TRX/BNB/ETH/SOL) and settlement to vetted GPU / DePIN providers running OSS-vetted abliterated models.
+Vision: Scale from ~19.8k users / $54M+ volume to **1M HNWI/UHNWI** and **$1B processed** via agentic commerce, private uncensored / cybersecurity-enabled inference, MCP, Travel incentives, aggressive domain/ASO, a **Cybersecurity Concierge** for UHNWIs tired of mainstream refusals, and full support for the **edge-first high-end consumer electronics compute frontier** — with KYC + multi-network stablecoin top-up (TRX/BNB/ETH/SOL + CHF/ZCHF and strong ecosystem stables) and settlement to vetted GPU / DePIN providers running OSS-vetted abliterated models.
 
 **Current public stats (Regolith.com, Dec 2026):** ~19,593–19,839 users, 97–100 countries, 54,097+ purchases, $54M+ value. Goal of 100k users by end-2026 (organic/referral). AI assistant Paul. U.S. trademark. SpaceX Pre-IPO history. Domain aggressive path to $10M+. Cyber concierge layer added for private / uncensored inference access. Edge-first alignment for local privacy, latency, and offline capability on 2026 flagship phones, laptops, spatial devices, handhelds, home hubs, wearables, TVs, and routers.
 
@@ -32,7 +32,7 @@ flowchart TD
 
     subgraph Regolith["Regolith.com"]
         KYC[5-min KYC]
-        TopUp[Stablecoin Top-Up<br/>TRX / BNB / ETH / SOL]
+        TopUp[Stablecoin Top-Up<br/>TRX / BNB / ETH / SOL + ZCHF/CHF]
         Products[Product Matrix + Travel]
         Settlement[Internal Settlement Engine]
     end
@@ -45,6 +45,7 @@ flowchart TD
 
 ## New Links
 
+- **2027-2031+ Agentic Activation Roadmap — Multi-Stablecoin Leverage ($ZCHF/$CHF + strong ecosystem stables) + Probability Engine on UnicornsMap.com**: notes/regolith-agentic-activation-roadmap-2027-2031-multi-stablecoin-leverage-probability-engine-dec2026.md
 - **Cyber inference ROI v2 — throughput-first model, measured B300/MI300X anchors, abliterated host table, on-demand contract ladder for sub-$1M cold start (Dec 17 2026)**: notes/regolith-cyber-inference-roi-v2-throughput-first-ondemand-contracts-dec2026.md
 - **DeepSeek V4.1 Flash 1214 Abliterated / Uncensored Cyber Inference ROI + Cold-Start On-Demand (sub-$1M path, Dec 17 2026)**: notes/deepseek-v41-flash-1214-abliterated-cyber-inference-roi-coldstart-dec2026.md
 - **UnicornsMap.com Investment Platform Profile Update (team, metrics, products, growth, 2027–2028 outlook + sources)**: notes/unicornsmap-regolith-investment-platform-profile-update-dec2026.md (see also notes/unicornsmap.md)
@@ -60,4 +61,4 @@ flowchart TD
 
 This repo is for public discussion. **Not investment advice.**
 
-Last updated: Dec 17, 2026.
+Last updated: Dec 18, 2026.
